@@ -1,0 +1,214 @@
+{
+  "id": "cubemaster",
+  "name": "CubeMaster: Cubo Mágico Timer",
+  "tagline": "Cronômetro WCA, 187 casos em 3D (CFOP, F2L, OLL, PLL, Roux) e simulador 2x2-5x5",
+  "description": "Evolua no Cubo Mágico do zero ao Sub-10 com o CubeMaster — o aplicativo completo de cronômetro WCA em tela cheia, academia interativa com 187 casos em 3D (Iniciante, CFOP completo, F2L Avançado e Roux), simulador virtual 2x2 a 5x5, treino de fingertricks, metrônomo e integração com Smart Cubes Bluetooth e cronômetros físicos.",
+  "category": "Ferramentas",
+  "rating": "4.9",
+  "reviewsCount": "500+",
+  "icon": "../assets/images/cubemaster/icon.jpeg",
+  "theme": {
+    "primary": "#3B82F6",
+    "secondary": "#06B6D4",
+    "dark": "#0B101B",
+    "light": "#93C5FD"
+  },
+  "storeDetails": {
+    "storeAppName": "CubeMaster: Cubo Mágico Timer",
+    "alternateNames": "CubeMaster / CubeMaster: Speedcube Timer 3D / Speed Cube",
+    "packageId": "com.rslima.speed_cube",
+    "developerName": "rsLima - Developer",
+    "legalEntity": "Rodrigo Santos Lima (ClassA / Class A Tecnologia)",
+    "contactEmail": "rodrigoriasantos@gmail.com",
+    "footerDeveloper": "rsLima - Developer — Rodrigo Santos Lima (ClassA)"
+  },
+  "links": {
+    "playStore": "https://play.google.com/store/apps/details?id=com.rslima.speed_cube",
+    "appStore": "soon",
+    "webApp": ""
+  },
+  "bullets": [
+    "Cronômetro WCA (17 Eventos)",
+    "187 Casos em Cubo 3D Animado",
+    "Smart Cubes BLE & Stackmat P2"
+  ],
+  "features": [
+    {
+      "title": "Cronômetro WCA em Tela Cheia",
+      "description": "Área de toque em 100% da tela (retrato e paisagem), embaralhamentos oficiais para todos os 17 eventos WCA, inspeção de 15s com alertas sonoros, penalidades +2/DNF, splits CFOP/Roux e médias PB, Ao5, Ao12, Ao50 e Ao100.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Academia Interativa com 187 Casos 3D",
+      "description": "Método Iniciante, CFOP Completo (Cruz, F2L, F2L Avançado, OLL e PLL) e Roux (Blocos, CMLL e LSE) com cubo 3D animado passo a passo, destaque nas peças-chave e validador matemático para seus próprios algoritmos.",
+      "icon": "🎨"
+    },
+    {
+      "title": "Simulador 3D & Fingertricks",
+      "description": "Pratique sem o cubo na mão no simulador virtual 2x2 a 5x5 com contador de TPS, esteira infinita de movimentos para fingertricks, metrônomo de precisão para Lookahead e treino de velocidade Alg TPS.",
+      "icon": "✨"
+    },
+    {
+      "title": "Bluetooth, Stackmat & Backup",
+      "description": "Conecte Smart Cubes Bluetooth (GAN, GoCube, Giiker/Xiaomi, QiYi), cronômetros físicos BLE e Stackmat P2 via áudio. Importe históricos do csTimer (.txt / .json) e faça backup completo offline.",
+      "icon": "📈"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Lucas Andrade",
+      "rating": 5,
+      "comment": "Melhor timer de cubo mágico que já usei! A academia com os 187 casos em 3D e o destaque só nas peças importantes facilitam demais decorar F2L, OLL e PLL.",
+      "role": "Speedcuber Sub-15"
+    },
+    {
+      "name": "Gabriel Costa",
+      "rating": 5,
+      "comment": "Funcionou perfeitamente com meu Smart Cube Bluetooth e ainda consegui importar todo o meu histórico do csTimer. Interface limpa e muito rápida.",
+      "role": "Competidor WCA"
+    },
+    {
+      "name": "Beatriz Nogueira",
+      "rating": 5,
+      "comment": "Comecei pelo método iniciante em 7 etapas e já estou aprendendo CFOP. O simulador 3D e o treino de dedos com metrônomo são excelentes!",
+      "role": "Usuária Verificada"
+    },
+    {
+      "name": "Matheus Oliveira",
+      "rating": 5,
+      "comment": "Inspeção de 15 segundos, splits por etapa e modo competição tudo no mesmo app. Completo do zero ao avançado!",
+      "role": "Entusiasta de Cubo Mágico"
+    }
+  ],
+  "privacyPolicy": [
+    {
+      "title": "1. Identificação do Aplicativo e do Desenvolvedor",
+      "paragraphs": [
+        "Esta Política de Privacidade aplica-se oficialmente ao aplicativo móvel CubeMaster: Cubo Mágico Timer (também exibido como CubeMaster, CubeMaster: Speedcube Timer 3D e anteriormente denominado Speed Cube), identificado na Google Play Store pelo pacote com.rslima.speed_cube.",
+        "O aplicativo é desenvolvido, publicado e mantido por rsLima - Developer, sob responsabilidade legal de Rodrigo Santos Lima (também atuando sob a marca ClassA / Class A Tecnologia).",
+        "Este documento explica de forma clara e transparente como os dados são coletados, utilizados, armazenados e protegidos ao utilizar o aplicativo CubeMaster: Cubo Mágico Timer (com.rslima.speed_cube). Ao instalar ou utilizar o aplicativo, você concorda com os termos descritos nesta Política de Privacidade.",
+        "Canal oficial de contato e privacidade do desenvolvedor: rodrigoriasantos@gmail.com."
+      ]
+    },
+    {
+      "title": "2. Dados Armazenados Localmente no Dispositivo",
+      "paragraphs": [
+        "O CubeMaster: Cubo Mágico Timer funciona prioritariamente offline e não exige criação de conta, cadastro ou login para o uso de seus recursos principais.",
+        "Todos os seus tempos de resolução, sessões, médias (PB, Ao5, Ao12, Ao50, Ao100), splits, progresso na academia de algoritmos, algoritmos personalizados e preferências do aplicativo são armazenados exclusivamente no armazenamento local do seu dispositivo.",
+        "O desenvolvedor (rsLima - Developer / Rodrigo Santos Lima / ClassA) não coleta, acessa ou armazena seus tempos ou histórico de treinos em servidores próprios."
+      ]
+    },
+    {
+      "title": "3. Permissões do Dispositivo e Recursos de Hardware (Opcionais)",
+      "paragraphs": [
+        "Algumas permissões do sistema operacional são solicitadas apenas quando você decide utilizar recursos específicos e opcionais do aplicativo:",
+        "• Bluetooth Low Energy — BLE (BLUETOOTH_SCAN, BLUETOOTH_CONNECT): utilizada exclusivamente quando o usuário opta por parear e conectar cubos inteligentes (GAN, GoCube, Giiker/Xiaomi, QiYi) ou cronômetros físicos Bluetooth (GAN Timer, QiYi Smart Timer). No Android 12 ou superior, a permissão de busca é declarada com a flag neverForLocation e o aplicativo não coleta, acessa nem rastreia sua localização GPS.",
+        "• Microfone / Entrada de Áudio (RECORD_AUDIO): utilizada exclusivamente quando o usuário ativa manualmente a conexão com cronômetros físicos Stackmat (G3/G4/G5) via cabo P2 (3,5 mm) para decodificar o sinal FSK de 1200-baud em tempo real. Nenhum áudio é gravado em arquivo, armazenado ou transmitido para servidores externos.",
+        "• Armazenamento e Compartilhamento de Arquivos: utilizado somente mediante ação explícita do usuário para importar históricos do csTimer (.txt / .json), exportar/restaurar arquivos de backup locais ou compartilhar cards de estatísticas.",
+        "• Vibração e Tela Ativa (VIBRATE / Keep Screen On): utilizados apenas para fornecer feedback tátil durante o uso do cronômetro/metrônomo e evitar que a tela desligue durante uma resolução."
+      ]
+    },
+    {
+      "title": "4. Dados Coletados Automaticamente por Serviços de Terceiros",
+      "paragraphs": [
+        "Para manter o aplicativo gratuito, estável e em constante melhoria, o CubeMaster: Cubo Mágico Timer (com.rslima.speed_cube) integra serviços de terceiros confiáveis que podem coletar dados técnicos e identificadores de dispositivo (como ID de publicidade, modelo do aparelho, versão do sistema operacional, endereço IP aproximado, eventos de uso anônimos e registros de falhas/crashes) de acordo com suas próprias políticas de privacidade:",
+        "• Google Play Services: https://policies.google.com/privacy",
+        "• Google AdMob (exibição de anúncios em banner e intersticiais): https://support.google.com/admob/answer/6128543",
+        "• Firebase Analytics (métricas agregadas de uso e desempenho): https://firebase.google.com/support/privacy",
+        "• Firebase Crashlytics (diagnóstico técnico e relatórios de erros/falhas): https://firebase.google.com/support/privacy",
+        "• OneSignal (envio de notificações push opcionais): https://onesignal.com/privacy_policy",
+        "Você pode gerenciar ou redefinir suas preferências de personalização de anúncios a qualquer momento nas configurações de privacidade do seu dispositivo Android (Configurações > Google > Anúncios) ou iOS."
+      ]
+    },
+    {
+      "title": "5. Compartilhamento e Comercialização de Dados",
+      "paragraphs": [
+        "Nós (rsLima - Developer / Rodrigo Santos Lima / ClassA) não vendemos, alugamos ou comercializamos dados pessoais dos usuários.",
+        "O processamento de dados técnicos por terceiros limita-se estritamente aos provedores listados na Seção 4, com a finalidade de exibição de anúncios, análise agregada de uso, correção de falhas técnicas e entrega de notificações."
+      ]
+    },
+    {
+      "title": "6. Retenção, Segurança e Exclusão de Dados",
+      "paragraphs": [
+        "Os dados de treino e configurações permanecem no seu dispositivo enquanto o aplicativo estiver instalado. Você pode apagar todos os dados locais a qualquer momento diretamente pelas configurações do aplicativo, limpando o armazenamento do aplicativo nas configurações do sistema ou desinstalando o CubeMaster: Cubo Mágico Timer.",
+        "Os dados de telemetria anônima e relatórios de erro tratados por Firebase e OneSignal seguem os prazos padrão de retenção de cada plataforma.",
+        "Caso deseje solicitar esclarecimentos adicionais ou a exclusão de eventuais dados associados ao seu uso, envie um e-mail para rodrigoriasantos@gmail.com informando o nome do aplicativo (CubeMaster / com.rslima.speed_cube). Responderemos e atenderemos solicitações válidas em até 30 dias."
+      ]
+    },
+    {
+      "title": "7. Privacidade de Crianças e Adolescentes",
+      "paragraphs": [
+        "O aplicativo não coleta intencionalmente dados pessoais identificáveis de crianças menores de 13 anos (ou idade mínima equivalente conforme a legislação aplicável, como a LGPD no Brasil e a COPPA nos EUA).",
+        "Caso pais ou responsáveis legais identifiquem que uma criança forneceu informações pessoais de forma indevida, solicitamos que entrem em contato imediatamente através de rodrigoriasantos@gmail.com para que possamos tomar as medidas cabíveis de remoção."
+      ]
+    },
+    {
+      "title": "8. Direitos do Usuário (LGPD e GDPR)",
+      "paragraphs": [
+        "Em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e regulamentos internacionais de privacidade (como o GDPR), você tem direito à confirmação de tratamento, acesso, correção, eliminação de dados quando aplicável, revogação de permissões do sistema (Bluetooth, Microfone e Notificações) diretamente nos ajustes do aparelho e informação sobre compartilhamento com terceiros."
+      ]
+    },
+    {
+      "title": "9. Alterações nesta Política e Contato Oficial",
+      "paragraphs": [
+        "Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo ou adequações legais e de políticas da Google Play Store. Recomendamos revisar esta página regularmente.",
+        "Responsável pelo Aplicativo: rsLima - Developer — Rodrigo Santos Lima (ClassA / Class A Tecnologia).",
+        "Aplicativo: CubeMaster: Cubo Mágico Timer (CubeMaster / Speed Cube) — Pacote: com.rslima.speed_cube.",
+        "E-mail para dúvidas e privacidade: rodrigoriasantos@gmail.com."
+      ]
+    }
+  ],
+  "termsOfUse": [
+    {
+      "title": "1. Identificação e Aceitação dos Termos",
+      "paragraphs": [
+        "Estes Termos de Uso regem o acesso e a utilização do aplicativo móvel CubeMaster: Cubo Mágico Timer (também conhecido como CubeMaster, CubeMaster: Speedcube Timer 3D e anteriormente Speed Cube — pacote com.rslima.speed_cube), desenvolvido e mantido por rsLima - Developer — Rodrigo Santos Lima (ClassA / Class A Tecnologia).",
+        "Ao baixar, instalar ou utilizar o aplicativo, você declara estar de acordo com estes Termos de Uso e com a nossa Política de Privacidade."
+      ]
+    },
+    {
+      "title": "2. Licença de Uso e Propriedade Intelectual",
+      "paragraphs": [
+        "Concedemos a você uma licença limitada, pessoal, revogável, não exclusiva e intransferível para instalar e utilizar o CubeMaster: Cubo Mágico Timer em dispositivos móveis compatíveis para fins pessoais, educacionais e de treinamento de speedcubing.",
+        "Não é permitido copiar, modificar, descompilar, realizar engenharia reversa, extrair o código-fonte ou redistribuir comercialmente o aplicativo sem autorização prévia por escrito do desenvolvedor (rsLima - Developer / Rodrigo Santos Lima / ClassA)."
+      ]
+    },
+    {
+      "title": "3. Recursos de Hardware, Treino e Backups",
+      "paragraphs": [
+        "A compatibilidade com dispositivos externos (como Smart Cubes Bluetooth GAN, GoCube, Giiker/Xiaomi, QiYi, cronômetros BLE e Stackmat via cabo P2) depende das especificações de firmware e hardware de cada fabricante.",
+        "Os dados de tempos, sessões e algoritmos personalizados ficam salvos localmente no seu aparelho. Recomendamos que você utilize periodicamente a função de exportação/backup offline do aplicativo para evitar perda de dados em caso de troca de aparelho, formatação ou desinstalação."
+      ]
+    },
+    {
+      "title": "4. Serviços de Terceiros e Anúncios",
+      "paragraphs": [
+        "O aplicativo pode exibir anúncios via Google AdMob e utilizar serviços como Google Play Services, Firebase Analytics, Firebase Crashlytics e OneSignal. O uso desses serviços também está sujeito aos respectivos termos e políticas de cada provedor."
+      ]
+    },
+    {
+      "title": "5. Isenção e Limitação de Responsabilidade",
+      "paragraphs": [
+        "O aplicativo é fornecido \"no estado em que se encontra\" (\"as is\"). Embora trabalhemos continuamente para oferecer máxima precisão e estabilidade, não garantimos que o serviço será ininterrupto ou livre de falhas.",
+        "O desenvolvedor (rsLima - Developer / Rodrigo Santos Lima / ClassA) não se responsabiliza por perdas de dados locais, danos a dispositivos de terceiros ou resultados obtidos em competições oficiais da WCA."
+      ]
+    },
+    {
+      "title": "6. Alterações nos Termos e Contato",
+      "paragraphs": [
+        "Estes Termos de Uso podem ser atualizados a qualquer momento. O uso continuado do aplicativo após eventuais alterações indica a sua concordância com os novos termos.",
+        "Em caso de dúvidas ou suporte técnico, entre em contato pelo e-mail: rodrigoriasantos@gmail.com."
+      ]
+    }
+  ],
+  "phoneScreenshot": "../assets/images/cubemaster/mockup.png",
+  "screenshots": [
+    "../assets/images/cubemaster/screenshot1.png",
+    "../assets/images/cubemaster/screenshot2.png",
+    "../assets/images/cubemaster/screenshot3.png",
+    "../assets/images/cubemaster/screenshot4.png",
+    "../assets/images/cubemaster/screenshot5.png",
+    "../assets/images/cubemaster/screenshot6.png",
+    "../assets/images/cubemaster/screenshot7.png"
+  ]
+}

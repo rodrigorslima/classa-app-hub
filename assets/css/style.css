@@ -460,11 +460,12 @@ header {
 
 .phone-mockup {
   position: relative;
-  width: 260px;
-  height: 530px;
-  background: #000;
+  width: 254px;
+  height: 572px;
+  background: var(--bg-color, #000);
   border: 11px solid #161a23;
   border-radius: 40px;
+  padding: 24px 0 10px;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 30px var(--glow-color);
   overflow: hidden;
   z-index: 2;
@@ -477,8 +478,8 @@ header {
   top: 6px;
   left: 50%;
   transform: translateX(-50%);
-  width: 80px;
-  height: 18px;
+  width: 72px;
+  height: 14px;
   background: #161a23;
   border-radius: 20px;
   z-index: 5;
@@ -487,7 +488,8 @@ header {
 .phone-screen {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: top center;
   display: block;
 }
 
@@ -1137,6 +1139,49 @@ header {
   border: 0;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   margin-bottom: 2.5rem;
+}
+
+.doc-identity-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.doc-identity-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary-color);
+  margin-bottom: 0.85rem;
+}
+
+.doc-identity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem 1.5rem;
+}
+
+.doc-identity-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.doc-identity-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.doc-identity-value {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  font-weight: 500;
+  word-break: break-word;
 }
 
 .doc-content h2 {

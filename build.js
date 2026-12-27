@@ -327,6 +327,37 @@ function build() {
 
     fs.writeFileSync(path.join(appDestDir, 'index.html'), compiledLandingHtml);
 
+    // Gerar bloco de identificação oficial do App e Desenvolvedor (Google Play Compliance)
+    let docIdentityBlockHtml = '';
+    if (app.storeDetails) {
+      const details = app.storeDetails;
+      const items = [];
+      if (details.storeAppName) items.push({ label: 'Aplicativo (Google Play)', value: details.storeAppName });
+      if (details.alternateNames) items.push({ label: 'Nomes Associados', value: details.alternateNames });
+      if (details.packageId) items.push({ label: 'Identificador do Pacote (Package ID)', value: details.packageId });
+      if (details.developerName) items.push({ label: 'Desenvolvedor (Google Play)', value: details.developerName });
+      if (details.legalEntity) items.push({ label: 'Responsável / Pessoa Física ou Jurídica', value: details.legalEntity });
+      if (details.contactEmail) items.push({ label: 'E-mail de Contato e Privacidade', value: details.contactEmail });
+
+      if (items.length > 0) {
+        docIdentityBlockHtml = `
+          <div class="doc-identity-card">
+            <div class="doc-identity-title">Identificação Oficial do Aplicativo e Desenvolvedor</div>
+            <div class="doc-identity-grid">
+              ${items.map(item => `
+              <div class="doc-identity-item">
+                <span class="doc-identity-label">${item.label}</span>
+                <span class="doc-identity-value">${item.value}</span>
+              </div>`).join('')}
+            </div>
+          </div>`;
+      }
+    }
+
+    const developerNameFooter = (app.storeDetails && app.storeDetails.footerDeveloper)
+      ? app.storeDetails.footerDeveloper
+      : 'ClassA';
+
     // ----------------------------------------------------
     // ARQUIVO B: privacidade.html (Política de Privacidade)
     // ----------------------------------------------------
@@ -339,6 +370,8 @@ function build() {
       .replace(/{{THEME_DARK}}/g, app.theme.dark)
       .replace(/{{THEME_LIGHT}}/g, app.theme.light)
       .replace(/{{DOC_TITLE}}/g, 'Política de Privacidade')
+      .replace(/{{DOC_IDENTITY_BLOCK}}/g, docIdentityBlockHtml)
+      .replace(/{{DEVELOPER_NAME}}/g, developerNameFooter)
       .replace(/{{DOC_CONTENT}}/g, privacyContentHtml);
 
     fs.writeFileSync(path.join(appDestDir, 'privacidade.html'), compiledPrivacyHtml);
@@ -355,6 +388,8 @@ function build() {
       .replace(/{{THEME_DARK}}/g, app.theme.dark)
       .replace(/{{THEME_LIGHT}}/g, app.theme.light)
       .replace(/{{DOC_TITLE}}/g, 'Termos de Uso')
+      .replace(/{{DOC_IDENTITY_BLOCK}}/g, docIdentityBlockHtml)
+      .replace(/{{DEVELOPER_NAME}}/g, developerNameFooter)
       .replace(/{{DOC_CONTENT}}/g, termsContentHtml);
 
     fs.writeFileSync(path.join(appDestDir, 'termos.html'), compiledTermsHtml);
