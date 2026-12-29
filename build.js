@@ -52,8 +52,13 @@ function build() {
   fs.mkdirSync(destCssDir, { recursive: true });
   fs.mkdirSync(destJsDir, { recursive: true });
 
-  // 2. Copiar arquivos de assets
-  fs.copyFileSync(path.join(assetsSrcDir, 'css', 'style.css'), path.join(destCssDir, 'style.css'));
+  // 2. Copiar arquivos de assets (todos os CSS e JS)
+  const cssSrcDir = path.join(assetsSrcDir, 'css');
+  for (const file of fs.readdirSync(cssSrcDir)) {
+    if (file.endsWith('.css')) {
+      fs.copyFileSync(path.join(cssSrcDir, file), path.join(destCssDir, file));
+    }
+  }
   fs.copyFileSync(path.join(assetsSrcDir, 'js', 'app-page.js'), path.join(destJsDir, 'app-page.js'));
   
   // Copiar pasta de imagens se existir
@@ -313,7 +318,35 @@ function build() {
     // ----------------------------------------------------
     // ARQUIVO A: index.html (Landing Page do App)
     // ----------------------------------------------------
-    let compiledLandingHtml = landingTemplate
+    const customTemplatePath = path.join(templatesDir, `${app.id}.html`);
+    const activeLandingTemplate = fs.existsSync(customTemplatePath)
+      ? fs.readFileSync(customTemplatePath, 'utf-8')
+      : landingTemplate;
+
+    const cpScreenshotsHtml = (app.screenshots || []).map((url, idx) => `
+            <div class="cp-shot-item">
+              <img src="${url}" alt="Tela ${idx + 1} do aplicativo ${app.name}" loading="lazy">
+            </div>`).join('\n');
+
+    const cpReviewsHtml = (app.reviews || []).map(rev => {
+      const initials = rev.name.trim().split(/\s+/).map(n => n[0]).join('').substring(0, 2).toUpperCase();
+      return `
+          <article class="cp-review-card">
+            <p class="cp-review-quote">"${rev.comment}"</p>
+            <div class="cp-review-footer">
+              <div class="cp-reviewer">
+                <span class="cp-avatar" aria-hidden="true">${initials}</span>
+                <div>
+                  <strong>${rev.name}</strong>
+                  <span>${rev.role}</span>
+                </div>
+              </div>
+              <span class="cp-stars" aria-label="${rev.rating} de 5 estrelas">${'★'.repeat(rev.rating)}</span>
+            </div>
+          </article>`;
+    }).join('\n');
+
+    let compiledLandingHtml = activeLandingTemplate
       .replace(/{{APP_NAME}}/g, app.name)
       .replace(/{{APP_TAGLINE}}/g, app.tagline)
       .replace(/{{APP_DESCRIPTION}}/g, app.description)
@@ -330,7 +363,11 @@ function build() {
       .replace(/{{APP_RATING}}/g, app.rating || '4.8')
       .replace(/{{APP_REVIEWS_COUNT}}/g, app.reviewsCount || '1.000')
       .replace(/{{PHONE_SCREENSHOT}}/g, phoneScreenshot)
-      .replace(/{{HERO_BULLETS}}/g, heroBulletsHtml);
+      .replace(/{{HERO_BULLETS}}/g, heroBulletsHtml)
+      .replace(/{{PLAY_STORE_URL}}/g, (app.links && app.links.playStore) || '#')
+      .replace(/{{APP_STORE_URL}}/g, (app.links && app.links.appStore) || '#')
+      .replace(/{{CP_SCREENSHOTS}}/g, cpScreenshotsHtml)
+      .replace(/{{CP_REVIEWS}}/g, cpReviewsHtml);
 
 
 
