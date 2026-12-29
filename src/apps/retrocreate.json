@@ -180,12 +180,12 @@
       ]
     }
   ],
-  "phoneScreenshot": "https://play-lh.googleusercontent.com/tEQzY_8bq66owtf0F_CZxPmGMmYDtTOpzG1_ASkFMZh8PTpAPJYdlVwG8vDF2ktVOqf3fPVzqBemx4EAkx4Ibw=w720-h1280",
+  "phoneScreenshot": "../assets/images/retrocreate/screenshot1.png",
   "screenshots": [
-    "https://play-lh.googleusercontent.com/tEQzY_8bq66owtf0F_CZxPmGMmYDtTOpzG1_ASkFMZh8PTpAPJYdlVwG8vDF2ktVOqf3fPVzqBemx4EAkx4Ibw=w720-h1280",
-    "https://play-lh.googleusercontent.com/CWW_M9FQl_GPUMKi6c0kQagW2qMOcEZENhnxQEJOszHB1X3aLhyed2je5jPmhnd2PnTPIMSeRUgHTQWoq_RcEw=w720-h1280",
-    "https://play-lh.googleusercontent.com/iaLZGT432DgL617tSbfQRcDXCgSjm5-kqiY39hAudFalRbAZFrLPqiS1A2QKRioebqqnrUZSFwqswsoXOWYQ=w720-h1280",
-    "https://play-lh.googleusercontent.com/MCO6p_9JXY7Mnlu5aV5vzmKo-QTf0baKj5aTWo1na18CdS3wp7hEg1JwtF807fCxGRx917TW8wNroYU4cEzb_w=w720-h1280",
-    "https://play-lh.googleusercontent.com/ZReqO3juHYGg0lTx1fJXz5MarNmo-9v7A6uKigkKIk2lTG64ZUfVcaXznQvvO433rKiO7EA_IcRftNVTeRwc=w720-h1280"
+    "../assets/images/retrocreate/screenshot1.png",
+    "../assets/images/retrocreate/screenshot2.png",
+    "../assets/images/retrocreate/screenshot3.png",
+    "../assets/images/retrocreate/screenshot4.png",
+    "../assets/images/retrocreate/screenshot5.png"
   ]
 }

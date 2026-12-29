@@ -3,40 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portal oficial de aplicativos do desenvolvedor ClassA.">
-  <title>ClassA | Aplicativos Oficiais</title>
-  
-  <!-- CSS Compartilhado -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>ClassA Tecnologia — Aplicativos Oficiais</title>
+  <meta name="description" content="Conheça os aplicativos oficiais da ClassA Tecnologia para negócios, produtividade, finanças e ferramentas do dia a dia.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rodrigorslima.github.io/classa-app-hub/">
+  <meta property="og:title" content="ClassA Tecnologia — Aplicativos Oficiais">
+  <meta property="og:description" content="Aplicativos práticos para comerciantes, profissionais e uso diário no Android e iOS.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon-classa.svg">
+  <link rel="stylesheet" href="assets/css/hub-light.css">
 </head>
-<body class="developer-portal">
-  <div class="glow-orb-secondary"></div>
+<body>
 
-  <main class="portal-container">
-    <!-- Hero / Header da Empresa -->
-    <header class="portal-hero">
-      <div class="dev-avatar">{}</div>
-      <h1 class="portal-title">
-        <span class="logo-class">Class</span><span class="logo-a">A</span><span class="logo-brackets">{}</span>
-      </h1>
-      <p class="portal-tagline">Desenvolvimento de aplicativos móveis eficientes, intuitivos e de alta qualidade.</p>
-    </header>
+  <header class="ca-header">
+    <div class="classa-wrap ca-header-inner">
+      <a href="./" class="ca-brand" aria-label="ClassA Tecnologia">
+        <img src="assets/images/logo-classa.png" alt="ClassA{}" class="ca-company-logo">
+      </a>
 
-    <!-- Grid de Projetos -->
-    <section class="portal-projects-section">
-      <h2 class="portal-section-title">Nossos Aplicativos</h2>
-      <div class="portal-apps-grid">
+      <nav class="ca-header-nav" aria-label="Navegação principal">
+        <a href="#aplicativos" class="ca-nav-link">Aplicativos</a>
+        <a href="cartazpromocional/" class="ca-header-cta" style="--ca-brand: #d92323;">
+          Cartaz Promocional
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="ca-portal-hero">
+    <div class="classa-wrap">
+      <span class="ca-portal-eyebrow">Portfólio oficial • Android e iOS</span>
+      <h1>Aplicativos feitos para facilitar o dia a dia.</h1>
+      <p>Ferramentas práticas para comércios, finanças pessoais, produtividade e utilidades — com foco em velocidade, simplicidade e resultado.</p>
+
+      <div class="ca-portal-controls">
+        <div class="ca-search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="caSearchInput" class="ca-search-input" placeholder="Buscar aplicativo..." aria-label="Buscar aplicativo">
+        </div>
+
+        <div class="ca-filter-pills" id="caFilterPills" role="group" aria-label="Filtrar por categoria">
+          {{PORTAL_CATEGORY_PILLS}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="ca-portal-main" id="aplicativos">
+    <div class="classa-wrap">
+      <div class="ca-portal-count" id="caAppsCount">{{PORTAL_APPS_COUNT}} aplicativos disponíveis</div>
+
+      <div class="ca-apps-grid" id="caAppsGrid">
         {{APP_LINKS_LIST}}
       </div>
-    </section>
 
-    <!-- Rodapé Limpo (sem GitHub) -->
-    <footer class="portal-footer">
-      <p>&copy; 2026 ClassA. Todos os direitos reservados.</p>
-    </footer>
+      <div class="ca-empty-state" id="caEmptyState">
+        Nenhum aplicativo encontrado para esse filtro.
+      </div>
+    </div>
   </main>
 
-  <!-- Script JS Compartilhado -->
-  <script src="assets/js/app-page.js"></script>
+  <footer class="ca-footer ca-footer--no-sticky">
+    <div class="classa-wrap ca-footer-inner">
+      <p>&copy; 2026 ClassA Tecnologia. Todos os direitos reservados.</p>
+      <div class="ca-footer-links">
+        <a href="cartazpromocional/">Cartaz Promocional</a>
+        <a href="tagproduto/">Tag Produto</a>
+        <a href="vendi/">Vendi</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var input = document.getElementById('caSearchInput');
+      var pills = document.querySelectorAll('.ca-filter-pill');
+      var cards = document.querySelectorAll('.ca-app-card');
+      var countEl = document.getElementById('caAppsCount');
+      var emptyEl = document.getElementById('caEmptyState');
+      var activeCat = 'all';
+
+      function applyFilters() {
+        var query = (input ? input.value : '').trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category') || '';
+          var hay = (card.getAttribute('data-search') || '').toLowerCase();
+          var matchCat = activeCat === 'all' || cat === activeCat;
+          var matchQuery = !query || hay.indexOf(query) !== -1;
+          var show = matchCat && matchQuery;
+          card.classList.toggle('is-hidden', !show);
+          if (show) visible++;
+        });
+
+        if (countEl) {
+          countEl.textContent = visible === 1
+            ? '1 aplicativo encontrado'
+            : visible + ' aplicativos disponíveis';
+        }
+        if (emptyEl) {
+          emptyEl.classList.toggle('is-visible', visible === 0);
+        }
+      }
+
+      if (input) {
+        input.addEventListener('input', applyFilters);
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          pills.forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          activeCat = pill.getAttribute('data-cat') || 'all';
+          applyFilters();
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -7,11 +7,10 @@ Ele funciona como um **Gerador de Sites Estáticos (SSG)** sob medida para o **G
 ---
 
 ## Recursos Principais
-- **Design Premium**: Visual moderno e responsivo, estilo *dark mode* com efeito de vidro fosco (*glassmorphism*), animações fluidas e fontes modernas.
-- **Tema Dinâmico por App**: Cada página de aplicativo adota automaticamente o esquema de cores e a identidade do seu app.
-- **Seções em Abas**: Landing Page + Política de Privacidade + Termos de Uso + Contato tudo dentro da mesma página do app em abas interativas, ideal para validações do Google Play e App Store.
-- **Busca e Filtros Instantâneos**: Filtre os apps por categoria e faça pesquisas em tempo real no hub central.
-- **Sem Dependências**: O build script e o servidor local rodam em Node.js puro. Sem `node_modules`, sem complexidade.
+- **Padrão de Conversão (CRO) para Landing Pages:** Veja o guia completo em [LANDING_PAGE_STANDARDS.md](./LANDING_PAGE_STANDARDS.md) com os padrões de design limpo (light-first), mobile-first, Smart OS CTA, prevenção de conflitos CSS e checklist de validação antes do deploy.
+- **Templates Dedicados por App:** Se existir `src/templates/<app-id>.html` (como em `cartazpromocional`), o `build.js` usa automaticamente esse template e copia todos os arquivos `.css` de `src/assets/css/`, preservando `privacidade.html`, `termos.html` e os demais apps.
+- **Tema Dinâmico por App:** Cada página de aplicativo adota automaticamente o esquema de cores e a identidade do seu app.
+- **Sem Dependências:** O build script e o servidor local rodam em Node.js puro. Sem `node_modules`, sem complexidade.
 
 ---
 

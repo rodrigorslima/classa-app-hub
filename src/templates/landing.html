@@ -3,116 +3,111 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Acesse a landing page oficial do aplicativo {{APP_NAME}}. Confira seus principais recursos e baixe agora mesmo!">
-  <title>{{APP_NAME}} | Site Oficial</title>
-  
-  <!-- CSS Compartilhado -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>{{APP_NAME}} — Site Oficial | ClassA</title>
+  <meta name="description" content="{{APP_TAGLINE}} {{APP_DESCRIPTION}}">
 
-  <!-- Estilos Dinâmicos do App (Cores do Tema) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rodrigorslima.github.io/classa-app-hub/{{APP_ID}}/">
+  <meta property="og:title" content="{{APP_NAME}} — {{APP_TAGLINE}}">
+  <meta property="og:description" content="{{APP_DESCRIPTION}}">
+  <meta property="og:image" content="https://rodrigorslima.github.io/classa-app-hub/{{APP_ICON_ABS}}">
+
+  <link rel="icon" type="image/png" href="{{APP_ICON}}">
+  <link rel="stylesheet" href="../assets/css/hub-light.css">
   <style>
     :root {
-      --primary-color: {{THEME_PRIMARY}};
-      --secondary-color: {{THEME_SECONDARY}};
-      --bg-color: {{THEME_DARK}};
-      --card-bg: rgba(255, 255, 255, 0.02);
-      --card-border: rgba(255, 255, 255, 0.05);
-      --card-hover-border: rgba(255, 255, 255, 0.15);
-      --glow-color: {{THEME_PRIMARY}}1c; /* 11% opacidade */
-    }
-    
-    body::after {
-      background: radial-gradient(circle, {{THEME_PRIMARY}}2d 0%, transparent 65%); /* 18% opacidade */
+      --ca-brand: {{THEME_PRIMARY}};
     }
   </style>
 </head>
 <body>
-  <div class="glow-orb-secondary"></div>
 
-  <!-- Cabeçalho Glassmorphic -->
-  <header>
-    <div class="nav-container">
-      <a href="../" class="logo">
-        <span class="logo-class">Class</span><span class="logo-a">A</span><span class="logo-brackets">{}</span>
+  <header class="ca-header">
+    <div class="classa-wrap ca-header-inner">
+      <a href="#topo" class="ca-brand">
+        <img src="{{APP_ICON}}" alt="{{APP_NAME}}">
+        <span>{{APP_NAME}}</span>
       </a>
 
-      <div class="footer-links">
-        <a href="./privacidade.html" class="footer-link">Privacidade</a>
-        <a href="./termos.html" class="footer-link">Termos</a>
-      </div>
+      <nav class="ca-header-nav" aria-label="Navegação principal">
+        <a href="#telas" class="ca-nav-link">Telas</a>
+        <a href="#recursos" class="ca-nav-link">Recursos</a>
+        <a href="#avaliacoes" class="ca-nav-link">Avaliações</a>
+        <a href="../" class="ca-nav-link">Todos os Apps</a>
+        {{HEADER_CTA_HTML}}
+      </nav>
     </div>
   </header>
 
-  <!-- Container Principal -->
-  <main class="app-detail-container">
-    
-    <!-- Hero Section do Aplicativo (Imersiva) -->
-    <section class="app-hero">
-      <div class="app-hero-info">
-        <div class="hero-brand">
-          <div class="app-hero-mini-icon">
-            <img src="{{APP_ICON}}" alt="Ícone de {{APP_NAME}}" class="app-icon-small">
+  <main id="topo">
+
+    <!-- HERO -->
+    <section class="ca-hero" id="hero">
+      <div class="classa-wrap ca-hero-grid">
+        <div>
+          <div class="ca-trust-bar">
+            <span class="ca-stars" aria-label="Nota {{APP_RATING}} de 5">★</span>
+            <span>{{APP_RATING}}</span>
+            <span class="ca-dot">·</span>
+            <span>{{APP_REVIEWS_LABEL}}</span>
+            <span class="ca-dot">·</span>
+            <span>{{APP_CATEGORY}}</span>
           </div>
-          <div class="brand-meta">
-            <span class="app-tag">{{APP_CATEGORY}}</span>
-            <div class="store-rating">
-              <span class="stars">★★★★★</span>
-              <span class="rating-value">{{APP_RATING}}</span>
-              <span class="rating-count">({{APP_REVIEWS_COUNT}} avaliações)</span>
+
+          <h1>{{APP_NAME}}</h1>
+          <p class="ca-hero-tagline">{{APP_TAGLINE}}</p>
+          <p class="ca-hero-desc">{{APP_DESCRIPTION}}</p>
+
+          <div class="ca-cta-group js-cta-group">
+            {{DOWNLOAD_BUTTONS_HTML}}
+          </div>
+
+          <div class="ca-cta-note">
+            {{HERO_TRUST_CHECKS}}
+          </div>
+        </div>
+
+        <div class="ca-hero-media">
+          <div class="ca-phone-frame">
+            <div class="ca-phone-screen">
+              <img src="{{PHONE_SCREENSHOT}}" alt="Tela do aplicativo {{APP_NAME}}">
             </div>
           </div>
         </div>
-
-        
-        <h1>{{APP_NAME}}</h1>
-        <p class="app-hero-tagline">{{APP_TAGLINE}}</p>
-        <p class="app-hero-desc">{{APP_DESCRIPTION}}</p>
-        
-        <!-- Marcadores Premium de Recursos Rápidos -->
-        <div class="hero-bullets">
-          {{HERO_BULLETS}}
-        </div>
-        
-        <!-- Botões de Download -->
-        <div class="download-badges">
-          {{DOWNLOAD_BADGES}}
-        </div>
-      </div>
-      
-      <!-- Mockup do Celular 3D Flutuante com o Print Real -->
-      <div class="hero-mockup-wrapper">
-        <div class="mockup-glow"></div>
-        <div class="phone-mockup">
-          <div class="phone-notch"></div>
-          <img src="{{PHONE_SCREENSHOT}}" alt="Captura de tela do {{APP_NAME}}" class="phone-screen">
-        </div>
       </div>
     </section>
 
-    <!-- Capturas de Tela (Galeria Imersiva) -->
+    <!-- TELAS REAIS -->
     {{SCREENSHOTS_SECTION}}
 
-    <!-- Recursos em Destaque -->
-    <section class="features-section">
-      <h2 class="section-title">Principais Recursos</h2>
-      <div class="features-grid">
-        {{FEATURES_LIST}}
+    <!-- RECURSOS -->
+    <section class="ca-section" id="recursos">
+      <div class="classa-wrap">
+        <div class="ca-section-header">
+          <span class="ca-eyebrow">Recursos principais</span>
+          <h2 class="ca-section-title">O que você faz com o {{APP_NAME}}</h2>
+        </div>
+
+        <div class="ca-features-grid">
+          {{FEATURES_LIST}}
+        </div>
+
+        {{MID_CTA_SECTION}}
       </div>
     </section>
 
-    <!-- Avaliações dos Usuários -->
+    <!-- AVALIAÇÕES -->
     {{REVIEWS_SECTION}}
 
-    <!-- CTA Final Banner Imersivo -->
-    <section class="support-section">
-
-      <div class="cta-banner">
-        <div class="cta-content">
-          <img src="{{APP_ICON}}" alt="Ícone de {{APP_NAME}}" class="cta-app-icon">
-          <h2>Pronto para otimizar sua rotina?</h2>
-          <p>Baixe agora mesmo o aplicativo {{APP_NAME}} na loja oficial e tenha a melhor experiência diretamente do seu smartphone.</p>
-          <div class="download-badges center-badges">
-            {{DOWNLOAD_BADGES}}
+    <!-- CTA FINAL -->
+    <section class="ca-final-cta">
+      <div class="classa-wrap">
+        <div class="ca-final-box">
+          <img src="{{APP_ICON}}" alt="{{APP_NAME}}">
+          <h2>Comece a usar o {{APP_NAME}}</h2>
+          <p>{{APP_TAGLINE}}</p>
+          <div class="ca-cta-group js-cta-group">
+            {{DOWNLOAD_BUTTONS_HTML}}
           </div>
         </div>
       </div>
@@ -120,17 +115,65 @@
 
   </main>
 
-  <!-- Rodapé -->
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ClassA. Todos os direitos reservados para {{APP_NAME}}.</p>
-      <div class="footer-links">
-        <a href="../" class="footer-link">Meus Apps</a>
-        <a href="./privacidade.html" class="footer-link">Política de Privacidade</a>
-        <a href="./termos.html" class="footer-link">Termos de Uso</a>
+  <footer class="ca-footer {{FOOTER_CLASS}}">
+    <div class="classa-wrap ca-footer-inner">
+      <p>&copy; 2026 ClassA Tecnologia — {{APP_NAME}}.</p>
+      <div class="ca-footer-links">
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+        <a href="../">Outros Apps</a>
+      </div>
     </div>
   </footer>
-  <!-- Script JS Compartilhado -->
-  <script src="../assets/js/app-page.js"></script>
+
+  {{STICKY_BAR_HTML}}
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var iosUrl = '{{APP_STORE_LIVE_URL}}';
+
+      if (isIOS && iosUrl) {
+        document.querySelectorAll('.js-smart-download').forEach(function (el) {
+          el.setAttribute('href', iosUrl);
+        });
+        document.querySelectorAll('.js-cta-group').forEach(function (group) {
+          var androidBtn = group.querySelector('.js-android-btn');
+          var iosBtn = group.querySelector('.js-ios-btn');
+          if (androidBtn && iosBtn) {
+            iosBtn.classList.remove('ca-store-btn--secondary');
+            iosBtn.classList.add('ca-store-btn--primary');
+            androidBtn.classList.remove('ca-store-btn--primary');
+            androidBtn.classList.add('ca-store-btn--secondary');
+            group.insertBefore(iosBtn, androidBtn);
+          }
+        });
+      }
+
+      var track = document.getElementById('caShotsTrack');
+      var prevBtn = document.getElementById('caShotsPrev');
+      var nextBtn = document.getElementById('caShotsNext');
+      if (track && prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', function () {
+          track.scrollBy({ left: -270, behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', function () {
+          track.scrollBy({ left: 270, behavior: 'smooth' });
+        });
+      }
+
+      var hero = document.getElementById('hero');
+      var stickyBar = document.getElementById('caStickyBar');
+      if (hero && stickyBar && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          var visible = !entries[0].isIntersecting;
+          stickyBar.classList.toggle('is-visible', visible);
+          stickyBar.setAttribute('aria-hidden', visible ? 'false' : 'true');
+        }, { threshold: 0.1 });
+        observer.observe(hero);
+      }
+    })();
+  </script>
 </body>
 </html>

@@ -4,76 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Termos de Uso do aplicativo Vendi.">
-  <title>Vendi | Termos de Uso</title>
-  
-  <!-- CSS Compartilhado -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>Vendi — Termos de Uso</title>
 
-  <!-- Estilos Dinâmicos do App (Cores do Tema) -->
+  <link rel="icon" type="image/png" href="../assets/images/vendi/icon.png">
+  <link rel="stylesheet" href="../assets/css/hub-light.css">
   <style>
     :root {
-      --primary-color: #00897b;
-      --secondary-color: #26c6da;
-      --bg-color: #020f0e;
-      --card-bg: rgba(255, 255, 255, 0.02);
-      --card-border: rgba(255, 255, 255, 0.05);
-      --glow-color: #00897b1a;
-    }
-    
-    body::after {
-      background: radial-gradient(circle, #00897b22 0%, transparent 70%);
+      --ca-brand: #00897b;
     }
   </style>
 </head>
-<body class="document-view">
-  <div class="glow-orb-secondary"></div>
+<body>
 
-  <!-- Cabeçalho Simplificado -->
-
-  <header>
-    <div class="nav-container">
-      <a href="../" class="logo">
-        <span class="logo-class">Class</span><span class="logo-a">A</span><span class="logo-brackets">{}</span>
+  <header class="ca-header">
+    <div class="classa-wrap ca-header-inner">
+      <a href="../" class="ca-brand" aria-label="ClassA Tecnologia">
+        <img src="../assets/images/logo-classa.png" alt="ClassA{}" class="ca-company-logo">
       </a>
 
-      <div class="footer-links">
-        <a href="./" class="footer-link">Landing Page</a>
-      </div>
+      <nav class="ca-header-nav">
+        <a href="./" class="ca-header-cta ca-header-cta--muted">Ver aplicativo</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Container Principal -->
-  <main class="app-detail-container">
-    
-    <!-- Botão de Voltar -->
-    <div class="back-btn-wrapper">
-      <a href="./" class="back-btn">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="19" y1="12" x2="5" y2="12"></line>
-          <polyline points="12 19 5 12 12 5"></polyline>
-        </svg>
-        Voltar para a Landing Page
-      </a>
-    </div>
+  <main class="ca-doc-main">
+    <div class="classa-wrap">
+      <a href="./" class="ca-back-link">← Voltar para Vendi</a>
 
-    <!-- Layout do Documento -->
-    <section class="document-section">
-      <div class="doc-card">
-        <div class="doc-content">
-          <h1>Termos de Uso</h1>
-          <p class="doc-last-updated">Última atualização: 2026</p>
-          
-          <div class="app-info-mini">
-            <img src="../assets/images/vendi/icon.png" alt="Ícone de Vendi" class="mini-icon">
-            <div>
-              <strong>Vendi</strong>
-              <span>Negócios</span>
-            </div>
+      <article class="ca-doc-card">
+        <h1>Termos de Uso</h1>
+        <p class="ca-doc-updated">Última atualização: 2026</p>
+
+        <div class="ca-doc-app-pill">
+          <img src="../assets/images/vendi/icon.png" alt="Vendi">
+          <div>
+            <strong>Vendi</strong>
+            <span>Negócios</span>
           </div>
-          
-          
-          <hr class="doc-separator">
-          
+        </div>
+
+        
+
+        <hr class="ca-doc-divider">
+
+        <div class="ca-doc-body">
           
       <h2>1. Aceitação dos Termos</h2>
       <p>Ao baixar e utilizar o aplicativo Vendi, você concorda com estes termos de uso. Se você não concordar com estes termos, não utilize o aplicativo.</p>
@@ -89,18 +64,16 @@
       <h2>4. Limitação de Responsabilidade</h2>
       <p>Em nenhum caso o desenvolvedor ou a ClassA serão responsáveis por quaisquer danos decorrentes do uso ou da incapacidade de usar o aplicativo Vendi.</p>
         </div>
-      </div>
-    </section>
-
+      </article>
+    </div>
   </main>
 
-  <!-- Rodapé -->
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ClassA. Todos os direitos reservados para Vendi.</p>
-      <div class="footer-links">
-        <a href="../" class="footer-link">Meus Apps</a>
-        <a href="./" class="footer-link">Landing Page</a>
+  <footer class="ca-footer ca-footer--no-sticky">
+    <div class="classa-wrap ca-footer-inner">
+      <p>&copy; 2026 ClassA Tecnologia — Vendi.</p>
+      <div class="ca-footer-links">
+        <a href="./">Página do App</a>
+        <a href="../">Outros Apps</a>
       </div>
     </div>
   </footer>

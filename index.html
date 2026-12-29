@@ -3,248 +3,350 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portal oficial de aplicativos do desenvolvedor ClassA.">
-  <title>ClassA | Aplicativos Oficiais</title>
-  
-  <!-- CSS Compartilhado -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>ClassA Tecnologia — Aplicativos Oficiais</title>
+  <meta name="description" content="Conheça os aplicativos oficiais da ClassA Tecnologia para negócios, produtividade, finanças e ferramentas do dia a dia.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rodrigorslima.github.io/classa-app-hub/">
+  <meta property="og:title" content="ClassA Tecnologia — Aplicativos Oficiais">
+  <meta property="og:description" content="Aplicativos práticos para comerciantes, profissionais e uso diário no Android e iOS.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon-classa.svg">
+  <link rel="stylesheet" href="assets/css/hub-light.css">
 </head>
-<body class="developer-portal">
-  <div class="glow-orb-secondary"></div>
+<body>
 
-  <main class="portal-container">
-    <!-- Hero / Header da Empresa -->
-    <header class="portal-hero">
-      <div class="dev-avatar">{}</div>
-      <h1 class="portal-title">
-        <span class="logo-class">Class</span><span class="logo-a">A</span><span class="logo-brackets">{}</span>
-      </h1>
-      <p class="portal-tagline">Desenvolvimento de aplicativos móveis eficientes, intuitivos e de alta qualidade.</p>
-    </header>
+  <header class="ca-header">
+    <div class="classa-wrap ca-header-inner">
+      <a href="./" class="ca-brand" aria-label="ClassA Tecnologia">
+        <img src="assets/images/logo-classa.png" alt="ClassA{}" class="ca-company-logo">
+      </a>
 
-    <!-- Grid de Projetos -->
-    <section class="portal-projects-section">
-      <h2 class="portal-section-title">Nossos Aplicativos</h2>
-      <div class="portal-apps-grid">
+      <nav class="ca-header-nav" aria-label="Navegação principal">
+        <a href="#aplicativos" class="ca-nav-link">Aplicativos</a>
+        <a href="cartazpromocional/" class="ca-header-cta" style="--ca-brand: #d92323;">
+          Cartaz Promocional
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="ca-portal-hero">
+    <div class="classa-wrap">
+      <span class="ca-portal-eyebrow">Portfólio oficial • Android e iOS</span>
+      <h1>Aplicativos feitos para facilitar o dia a dia.</h1>
+      <p>Ferramentas práticas para comércios, finanças pessoais, produtividade e utilidades — com foco em velocidade, simplicidade e resultado.</p>
+
+      <div class="ca-portal-controls">
+        <div class="ca-search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="caSearchInput" class="ca-search-input" placeholder="Buscar aplicativo..." aria-label="Buscar aplicativo">
+        </div>
+
+        <div class="ca-filter-pills" id="caFilterPills" role="group" aria-label="Filtrar por categoria">
+          <button type="button" class="ca-filter-pill is-active" data-cat="all">Todos (11)</button>
+          <button type="button" class="ca-filter-pill" data-cat="Beleza">Beleza</button>
+          <button type="button" class="ca-filter-pill" data-cat="Esportes">Esportes</button>
+          <button type="button" class="ca-filter-pill" data-cat="Ferramentas">Ferramentas</button>
+          <button type="button" class="ca-filter-pill" data-cat="Finanças">Finanças</button>
+          <button type="button" class="ca-filter-pill" data-cat="Fotografia">Fotografia</button>
+          <button type="button" class="ca-filter-pill" data-cat="Negócios">Negócios</button>
+          <button type="button" class="ca-filter-pill" data-cat="Produtividade">Produtividade</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="ca-portal-main" id="aplicativos">
+    <div class="classa-wrap">
+      <div class="ca-portal-count" id="caAppsCount">11 aplicativos disponíveis</div>
+
+      <div class="ca-apps-grid" id="caAppsGrid">
         
-    <a href="cartazpromocional/" class="portal-app-card" style="--theme-color: #ff5722">
-      <div class="portal-app-card-header">
-        <img src="assets/images/cartazpromocional/icon.png" alt="Ícone de Cartaz Promocional" class="portal-app-icon">
-        <span class="portal-app-badge">Negócios</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Cartaz Promocional</h3>
-        <p>Crie cartazes de ofertas incríveis para seu comércio em segundos!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="cartazpromocional/" class="ca-app-card" data-category="Negócios" data-search="Cartaz Promocional Negócios Crie cartazes de ofertas incríveis para seu comércio em segundos!" style="--card-accent: #ff5722">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/cartazpromocional/icon.png" alt="Cartaz Promocional" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Cartaz Promocional</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Negócios</span>
+                  <span><span class="ca-stars">★</span> 4.8</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Crie cartazes de ofertas incríveis para seu comércio em segundos!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span><span class="ca-store-tag">iOS</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="cubemaster/" class="portal-app-card" style="--theme-color: #3B82F6">
-      <div class="portal-app-card-header">
-        <img src="assets/images/cubemaster/icon.jpeg" alt="Ícone de CubeMaster: Cubo Mágico Timer" class="portal-app-icon">
-        <span class="portal-app-badge">Ferramentas</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>CubeMaster: Cubo Mágico Timer</h3>
-        <p>Cronômetro WCA, 187 casos em 3D (CFOP, F2L, OLL, PLL, Roux) e simulador 2x2-5x5</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="cubemaster/" class="ca-app-card" data-category="Ferramentas" data-search="CubeMaster: Cubo Mágico Timer Ferramentas Cronômetro WCA, 187 casos em 3D (CFOP, F2L, OLL, PLL, Roux) e simulador 2x2-5x5" style="--card-accent: #3B82F6">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/cubemaster/icon.jpeg" alt="CubeMaster: Cubo Mágico Timer" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>CubeMaster: Cubo Mágico Timer</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Ferramentas</span>
+                  <span><span class="ca-stars">★</span> 4.9</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Cronômetro WCA, 187 casos em 3D (CFOP, F2L, OLL, PLL, Roux) e simulador 2x2-5x5</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="eduusados/" class="portal-app-card" style="--theme-color: #8F4E28">
-      <div class="portal-app-card-header">
-        <img src="assets/images/eduusados/icon.png" alt="Ícone de É Du Usados" class="portal-app-icon">
-        <span class="portal-app-badge">Negócios</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>É Du Usados</h3>
-        <p>Marketplace de maquinários agrícolas usados — com intermediação segura!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="eduusados/" class="ca-app-card" data-category="Negócios" data-search="É Du Usados Negócios Marketplace de maquinários agrícolas usados — com intermediação segura!" style="--card-accent: #8F4E28">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/eduusados/icon.png" alt="É Du Usados" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>É Du Usados</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Negócios</span>
+                  <span><span class="ca-stars">★</span> 5.0</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Marketplace de maquinários agrícolas usados — com intermediação segura!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag ca-store-tag--soon">Em breve</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="listapro/" class="portal-app-card" style="--theme-color: #7c3aed">
-      <div class="portal-app-card-header">
-        <img src="assets/images/listapro/icon.png" alt="Ícone de Lista Pro" class="portal-app-icon">
-        <span class="portal-app-badge">Produtividade</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Lista Pro</h3>
-        <p>Seu assistente inteligente de compras, sem anúncios e sem limites!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="listapro/" class="ca-app-card" data-category="Produtividade" data-search="Lista Pro Produtividade Seu assistente inteligente de compras, sem anúncios e sem limites!" style="--card-accent: #7c3aed">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/listapro/icon.png" alt="Lista Pro" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Lista Pro</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Produtividade</span>
+                  <span><span class="ca-stars">★</span> 4.9</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Seu assistente inteligente de compras, sem anúncios e sem limites!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="meumes/" class="portal-app-card" style="--theme-color: #0D5C4B">
-      <div class="portal-app-card-header">
-        <img src="assets/images/meumes/icon.png" alt="Ícone de Meu Mês" class="portal-app-icon">
-        <span class="portal-app-badge">Finanças</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Meu Mês</h3>
-        <p>Controle Financeiro Mensal Inteligente — Saiba o que paga, o que recebe e quanto sobra!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="meumes/" class="ca-app-card" data-category="Finanças" data-search="Meu Mês Finanças Controle Financeiro Mensal Inteligente — Saiba o que paga, o que recebe e quanto sobra!" style="--card-accent: #0D5C4B">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/meumes/icon.png" alt="Meu Mês" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Meu Mês</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Finanças</span>
+                  <span><span class="ca-stars">★</span> 4.9</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Controle Financeiro Mensal Inteligente — Saiba o que paga, o que recebe e quanto sobra!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="placarvolei/" class="portal-app-card" style="--theme-color: #e53935">
-      <div class="portal-app-card-header">
-        <img src="assets/images/placarvolei/icon.png" alt="Ícone de Placar de Vôlei" class="portal-app-icon">
-        <span class="portal-app-badge">Esportes</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Placar de Vôlei</h3>
-        <p>Acompanhe o placar dos seus jogos de vôlei em tempo real!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="placarvolei/" class="ca-app-card" data-category="Esportes" data-search="Placar de Vôlei Esportes Acompanhe o placar dos seus jogos de vôlei em tempo real!" style="--card-accent: #e53935">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/placarvolei/icon.png" alt="Placar de Vôlei" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Placar de Vôlei</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Esportes</span>
+                  <span><span class="ca-stars">★</span> 4.7</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Acompanhe o placar dos seus jogos de vôlei em tempo real!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="retrocreate/" class="portal-app-card" style="--theme-color: #8d6e63">
-      <div class="portal-app-card-header">
-        <img src="assets/images/retrocreate/icon.png" alt="Ícone de Retro Create" class="portal-app-icon">
-        <span class="portal-app-badge">Fotografia</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Retro Create</h3>
-        <p>Transforme suas fotos em memórias vintage com molduras clássicas instantâneas!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="retrocreate/" class="ca-app-card" data-category="Fotografia" data-search="Retro Create Fotografia Transforme suas fotos em memórias vintage com molduras clássicas instantâneas!" style="--card-accent: #8d6e63">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/retrocreate/icon.png" alt="Retro Create" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Retro Create</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Fotografia</span>
+                  <span><span class="ca-stars">★</span> 4.8</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Transforme suas fotos em memórias vintage com molduras clássicas instantâneas!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="saloncare/" class="portal-app-card" style="--theme-color: #8B5E3C">
-      <div class="portal-app-card-header">
-        <img src="assets/images/saloncare/icon.png" alt="Ícone de Salon Care" class="portal-app-icon">
-        <span class="portal-app-badge">Beleza</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Salon Care</h3>
-        <p>Agenda, ficha capilar e cronograma para o seu salão — com backup e sync no aparelho.</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="saloncare/" class="ca-app-card" data-category="Beleza" data-search="Salon Care Beleza Agenda, ficha capilar e cronograma para o seu salão — com backup e sync no aparelho." style="--card-accent: #8B5E3C">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/saloncare/icon.png" alt="Salon Care" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Salon Care</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Beleza</span>
+                  <span><span class="ca-stars">★</span> 5.0</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Agenda, ficha capilar e cronograma para o seu salão — com backup e sync no aparelho.</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag ca-store-tag--soon">Em breve</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="sorteio/" class="portal-app-card" style="--theme-color: #6a1b9a">
-      <div class="portal-app-card-header">
-        <img src="assets/images/sorteio/icon.png" alt="Ícone de Sorteio" class="portal-app-icon">
-        <span class="portal-app-badge">Ferramentas</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Sorteio</h3>
-        <p>Sorteie números e nomes com rapidez, histórico e modo automático!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="sorteio/" class="ca-app-card" data-category="Ferramentas" data-search="Sorteio Ferramentas Sorteie números e nomes com rapidez, histórico e modo automático!" style="--card-accent: #6a1b9a">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/sorteio/icon.png" alt="Sorteio" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Sorteio</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Ferramentas</span>
+                  <span><span class="ca-stars">★</span> 4.8</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Sorteie números e nomes com rapidez, histórico e modo automático!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span><span class="ca-store-tag">iOS</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="tagproduto/" class="portal-app-card" style="--theme-color: #1565c0">
-      <div class="portal-app-card-header">
-        <img src="assets/images/tagproduto/icon.png" alt="Ícone de Tag Produto" class="portal-app-icon">
-        <span class="portal-app-badge">Negócios</span>
-      </div>
-      <div class="portal-app-card-body">
-        <h3>Tag Produto</h3>
-        <p>Crie etiquetas de prateleira e produto com agilidade e profissionalismo!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
+        <a href="tagproduto/" class="ca-app-card" data-category="Negócios" data-search="Tag Produto Negócios Crie etiquetas de prateleira e produto com agilidade e profissionalismo!" style="--card-accent: #1565c0">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/tagproduto/icon.png" alt="Tag Produto" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Tag Produto</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Negócios</span>
+                  <span><span class="ca-stars">★</span> 4.7</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Crie etiquetas de prateleira e produto com agilidade e profissionalismo!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span><span class="ca-store-tag">iOS</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
 
-    <a href="vendi/" class="portal-app-card" style="--theme-color: #00897b">
-      <div class="portal-app-card-header">
-        <img src="assets/images/vendi/icon.png" alt="Ícone de Vendi" class="portal-app-icon">
-        <span class="portal-app-badge">Negócios</span>
+        <a href="vendi/" class="ca-app-card" data-category="Negócios" data-search="Vendi Negócios Venda, Organize e Cresça — o sistema de vendas no seu bolso!" style="--card-accent: #00897b">
+          <div>
+            <div class="ca-app-card-top">
+              <img src="assets/images/vendi/icon.png" alt="Vendi" class="ca-app-card-icon" loading="lazy">
+              <div class="ca-app-card-meta">
+                <h3>Vendi</h3>
+                <div class="ca-app-card-badges">
+                  <span class="ca-cat-pill">Negócios</span>
+                  <span><span class="ca-stars">★</span> 4.8</span>
+                </div>
+              </div>
+            </div>
+            <p class="ca-app-card-desc" style="margin-top: 12px;">Venda, Organize e Cresça — o sistema de vendas no seu bolso!</p>
+          </div>
+          <div class="ca-app-card-foot">
+            <div class="ca-store-tags"><span class="ca-store-tag">Android</span><span class="ca-store-tag">iOS</span></div>
+            <span class="ca-card-link">Ver detalhes →</span>
+          </div>
+        </a>
       </div>
-      <div class="portal-app-card-body">
-        <h3>Vendi</h3>
-        <p>Venda, Organize e Cresça — o sistema de vendas no seu bolso!</p>
-      </div>
-      <div class="portal-app-card-footer">
-        <span class="portal-app-action">Ver Detalhes</span>
-        <svg class="portal-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
-      </div>
-    </a>
-    
-      </div>
-    </section>
 
-    <!-- Rodapé Limpo (sem GitHub) -->
-    <footer class="portal-footer">
-      <p>&copy; 2026 ClassA. Todos os direitos reservados.</p>
-    </footer>
+      <div class="ca-empty-state" id="caEmptyState">
+        Nenhum aplicativo encontrado para esse filtro.
+      </div>
+    </div>
   </main>
 
-  <!-- Script JS Compartilhado -->
-  <script src="assets/js/app-page.js"></script>
+  <footer class="ca-footer ca-footer--no-sticky">
+    <div class="classa-wrap ca-footer-inner">
+      <p>&copy; 2026 ClassA Tecnologia. Todos os direitos reservados.</p>
+      <div class="ca-footer-links">
+        <a href="cartazpromocional/">Cartaz Promocional</a>
+        <a href="tagproduto/">Tag Produto</a>
+        <a href="vendi/">Vendi</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var input = document.getElementById('caSearchInput');
+      var pills = document.querySelectorAll('.ca-filter-pill');
+      var cards = document.querySelectorAll('.ca-app-card');
+      var countEl = document.getElementById('caAppsCount');
+      var emptyEl = document.getElementById('caEmptyState');
+      var activeCat = 'all';
+
+      function applyFilters() {
+        var query = (input ? input.value : '').trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category') || '';
+          var hay = (card.getAttribute('data-search') || '').toLowerCase();
+          var matchCat = activeCat === 'all' || cat === activeCat;
+          var matchQuery = !query || hay.indexOf(query) !== -1;
+          var show = matchCat && matchQuery;
+          card.classList.toggle('is-hidden', !show);
+          if (show) visible++;
+        });
+
+        if (countEl) {
+          countEl.textContent = visible === 1
+            ? '1 aplicativo encontrado'
+            : visible + ' aplicativos disponíveis';
+        }
+        if (emptyEl) {
+          emptyEl.classList.toggle('is-visible', visible === 0);
+        }
+      }
+
+      if (input) {
+        input.addEventListener('input', applyFilters);
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          pills.forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          activeCat = pill.getAttribute('data-cat') || 'all';
+          applyFilters();
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

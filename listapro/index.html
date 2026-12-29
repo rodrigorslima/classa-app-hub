@@ -3,318 +3,279 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Acesse a landing page oficial do aplicativo Lista Pro. Confira seus principais recursos e baixe agora mesmo!">
-  <title>Lista Pro | Site Oficial</title>
-  
-  <!-- CSS Compartilhado -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <title>Lista Pro — Site Oficial | ClassA</title>
+  <meta name="description" content="Seu assistente inteligente de compras, sem anúncios e sem limites! O Lista Pro é o aplicativo definitivo para organizar suas compras no supermercado. Crie listas ilimitadas, organize itens por corredores, defina quantidades e unidades de medida, acompanhe estatísticas de gastos e personalize a interface com temas exclusivos. Uma experiência premium, rápida e focada em otimizar seu tempo e dinheiro.">
 
-  <!-- Estilos Dinâmicos do App (Cores do Tema) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rodrigorslima.github.io/classa-app-hub/listapro/">
+  <meta property="og:title" content="Lista Pro — Seu assistente inteligente de compras, sem anúncios e sem limites!">
+  <meta property="og:description" content="O Lista Pro é o aplicativo definitivo para organizar suas compras no supermercado. Crie listas ilimitadas, organize itens por corredores, defina quantidades e unidades de medida, acompanhe estatísticas de gastos e personalize a interface com temas exclusivos. Uma experiência premium, rápida e focada em otimizar seu tempo e dinheiro.">
+  <meta property="og:image" content="https://rodrigorslima.github.io/classa-app-hub/assets/images/listapro/icon.png">
+
+  <link rel="icon" type="image/png" href="../assets/images/listapro/icon.png">
+  <link rel="stylesheet" href="../assets/css/hub-light.css">
   <style>
     :root {
-      --primary-color: #7c3aed;
-      --secondary-color: #f59e0b;
-      --bg-color: #0d0714;
-      --card-bg: rgba(255, 255, 255, 0.02);
-      --card-border: rgba(255, 255, 255, 0.05);
-      --card-hover-border: rgba(255, 255, 255, 0.15);
-      --glow-color: #7c3aed1c; /* 11% opacidade */
-    }
-    
-    body::after {
-      background: radial-gradient(circle, #7c3aed2d 0%, transparent 65%); /* 18% opacidade */
+      --ca-brand: #7c3aed;
     }
   </style>
 </head>
 <body>
-  <div class="glow-orb-secondary"></div>
 
-  <!-- Cabeçalho Glassmorphic -->
-  <header>
-    <div class="nav-container">
-      <a href="../" class="logo">
-        <span class="logo-class">Class</span><span class="logo-a">A</span><span class="logo-brackets">{}</span>
+  <header class="ca-header">
+    <div class="classa-wrap ca-header-inner">
+      <a href="#topo" class="ca-brand">
+        <img src="../assets/images/listapro/icon.png" alt="Lista Pro">
+        <span>Lista Pro</span>
       </a>
 
-      <div class="footer-links">
-        <a href="./privacidade.html" class="footer-link">Privacidade</a>
-        <a href="./termos.html" class="footer-link">Termos</a>
-      </div>
+      <nav class="ca-header-nav" aria-label="Navegação principal">
+        <a href="#telas" class="ca-nav-link">Telas</a>
+        <a href="#recursos" class="ca-nav-link">Recursos</a>
+        <a href="#avaliacoes" class="ca-nav-link">Avaliações</a>
+        <a href="../" class="ca-nav-link">Todos os Apps</a>
+        <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="ca-header-cta js-smart-download">Baixar grátis</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Container Principal -->
-  <main class="app-detail-container">
-    
-    <!-- Hero Section do Aplicativo (Imersiva) -->
-    <section class="app-hero">
-      <div class="app-hero-info">
-        <div class="hero-brand">
-          <div class="app-hero-mini-icon">
-            <img src="../assets/images/listapro/icon.png" alt="Ícone de Lista Pro" class="app-icon-small">
+  <main id="topo">
+
+    <!-- HERO -->
+    <section class="ca-hero" id="hero">
+      <div class="classa-wrap ca-hero-grid">
+        <div>
+          <div class="ca-trust-bar">
+            <span class="ca-stars" aria-label="Nota 4.9 de 5">★</span>
+            <span>4.9</span>
+            <span class="ca-dot">·</span>
+            <span>1.430 avaliações</span>
+            <span class="ca-dot">·</span>
+            <span>Produtividade</span>
           </div>
-          <div class="brand-meta">
-            <span class="app-tag">Produtividade</span>
-            <div class="store-rating">
-              <span class="stars">★★★★★</span>
-              <span class="rating-value">4.9</span>
-              <span class="rating-count">(1.430 avaliações)</span>
+
+          <h1>Lista Pro</h1>
+          <p class="ca-hero-tagline">Seu assistente inteligente de compras, sem anúncios e sem limites!</p>
+          <p class="ca-hero-desc">O Lista Pro é o aplicativo definitivo para organizar suas compras no supermercado. Crie listas ilimitadas, organize itens por corredores, defina quantidades e unidades de medida, acompanhe estatísticas de gastos e personalize a interface com temas exclusivos. Uma experiência premium, rápida e focada em otimizar seu tempo e dinheiro.</p>
+
+          <div class="ca-cta-group js-cta-group">
+            
+            <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="ca-store-btn ca-store-btn--primary js-android-btn">
+              <svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58-33.2-67.8 67.8 67.8 67.8 58-33.2c20.8-11.9 28.7-33.4 28.7-56.1 0-22.8-7.9-44.3-28.7-56.1zM325.3 277.7l60.1 60.1L104.6 499l220.7-221.3z"/></svg>
+              <span class="ca-store-btn-text">
+                <span class="ca-store-btn-sub">Baixar grátis no</span>
+                <span class="ca-store-btn-main">Google Play</span>
+              </span>
+            </a>
+            <div class="ca-store-btn ca-store-btn--soon" aria-disabled="true">
+              <svg viewBox="0 0 384 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-48.7-22.9-84.5-22.4-45.3.6-87.4 25.9-111.1 66.2-48.6 82.2-12.1 201.3 34 263.7 22.4 30.7 49 61.1 82.5 60 32.5-1.2 44.7-20.8 84.4-20.8 39.5 0 50.7 20.8 84.5 20.1 34.1-.7 57.5-27.4 79.8-60.1 25.7-37.1 36.2-73 36.8-75-1.1-.5-70.2-26.2-70.8-106.5zM290.4 86.1c31.3-37.9 25.2-71.8 25.2-71.8s-31.3 2.7-57.9 33.7c-24.9 29-22.8 61.2-22.8 61.2s24.2 4.8 55.5-23.1z"/></svg>
+              <span class="ca-store-btn-text">
+                <span class="ca-store-btn-sub">Em breve na</span>
+                <span class="ca-store-btn-main">App Store</span>
+              </span>
             </div>
           </div>
-        </div>
 
-        
-        <h1>Lista Pro</h1>
-        <p class="app-hero-tagline">Seu assistente inteligente de compras, sem anúncios e sem limites!</p>
-        <p class="app-hero-desc">O Lista Pro é o aplicativo definitivo para organizar suas compras no supermercado. Crie listas ilimitadas, organize itens por corredores, defina quantidades e unidades de medida, acompanhe estatísticas de gastos e personalize a interface com temas exclusivos. Uma experiência premium, rápida e focada em otimizar seu tempo e dinheiro.</p>
-        
-        <!-- Marcadores Premium de Recursos Rápidos -->
-        <div class="hero-bullets">
-          
-          <div class="hero-bullet-item">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>Livre de Anúncios</span>
-          </div>
+          <div class="ca-cta-note">
+            
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg> Livre de Anúncios</span>
 
-          <div class="hero-bullet-item">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>Focado em Performance</span>
-          </div>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg> Focado em Performance</span>
 
-          <div class="hero-bullet-item">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span>Listas Ilimitadas</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg> Listas Ilimitadas</span>
           </div>
         </div>
-        
-        <!-- Botões de Download -->
-        <div class="download-badges">
-          
-      <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="badge-btn">
-        <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58-33.2-67.8 67.8 67.8 67.8 58-33.2c20.8-11.9 28.7-33.4 28.7-56.1 0-22.8-7.9-44.3-28.7-56.1zM325.3 277.7l60.1 60.1L104.6 499l220.7-221.3z"/></svg>
-        <div class="badge-btn-text">
-          <span class="subtext">Disponível no</span>
-          <span class="maintext">Google Play</span>
-        </div>
-      </a>
-      <div class="badge-btn badge-btn-soon" title="Em breve na App Store">
-        <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-48.7-22.9-84.5-22.4-45.3.6-87.4 25.9-111.1 66.2-48.6 82.2-12.1 201.3 34 263.7 22.4 30.7 49 61.1 82.5 60 32.5-1.2 44.7-20.8 84.4-20.8 39.5 0 50.7 20.8 84.5 20.1 34.1-.7 57.5-27.4 79.8-60.1 25.7-37.1 36.2-73 36.8-75-1.1-.5-70.2-26.2-70.8-106.5zM290.4 86.1c31.3-37.9 25.2-71.8 25.2-71.8s-31.3 2.7-57.9 33.7c-24.9 29-22.8 61.2-22.8 61.2s24.2 4.8 55.5-23.1z"/></svg>
-        <div class="badge-btn-text">
-          <span class="subtext">Em breve na</span>
-          <span class="maintext">App Store</span>
-        </div>
-        <span class="badge-soon-chip">Em breve</span>
-      </div>
-        </div>
-      </div>
-      
-      <!-- Mockup do Celular 3D Flutuante com o Print Real -->
-      <div class="hero-mockup-wrapper">
-        <div class="mockup-glow"></div>
-        <div class="phone-mockup">
-          <div class="phone-notch"></div>
-          <img src="../assets/images/listapro/screenshot1.png" alt="Captura de tela do Lista Pro" class="phone-screen">
+
+        <div class="ca-hero-media">
+          <div class="ca-phone-frame">
+            <div class="ca-phone-screen">
+              <img src="../assets/images/listapro/screenshot1.png" alt="Tela do aplicativo Lista Pro">
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Capturas de Tela (Galeria Imersiva) -->
+    <!-- TELAS REAIS -->
     
-    <!-- Capturas de Tela -->
-    <section class="screenshots-section">
-      <h2 class="section-title">Capturas de Tela</h2>
-      <div class="screenshots-container-wrapper">
-        <button class="carousel-control prev" aria-label="Anterior">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-        </button>
-        <div class="screenshots-container">
+    <section class="ca-section ca-section--tinted" id="telas">
+      <div class="classa-wrap">
+        <div class="ca-shots-head">
+          <div class="ca-section-header">
+            <span class="ca-eyebrow">Por dentro do app</span>
+            <h2 class="ca-section-title">Telas reais do Lista Pro</h2>
+            <p class="ca-section-lead">Arraste para o lado para conhecer a interface.</p>
+          </div>
           
-          <div class="screenshot-wrapper">
-            <img src="../assets/images/listapro/screenshot1.png" alt="Captura de tela do Lista Pro" class="screenshot-img" loading="lazy">
-          </div>
-
-          <div class="screenshot-wrapper">
-            <img src="../assets/images/listapro/screenshot2.png" alt="Captura de tela do Lista Pro" class="screenshot-img" loading="lazy">
-          </div>
-
-          <div class="screenshot-wrapper">
-            <img src="../assets/images/listapro/screenshot3.png" alt="Captura de tela do Lista Pro" class="screenshot-img" loading="lazy">
-          </div>
-
-          <div class="screenshot-wrapper">
-            <img src="../assets/images/listapro/screenshot4.png" alt="Captura de tela do Lista Pro" class="screenshot-img" loading="lazy">
-          </div>
-
-          <div class="screenshot-wrapper">
-            <img src="../assets/images/listapro/screenshot5.png" alt="Captura de tela do Lista Pro" class="screenshot-img" loading="lazy">
+          <div class="ca-shots-nav" aria-label="Navegar pelas telas">
+            <button type="button" class="ca-shots-arrow" id="caShotsPrev" aria-label="Tela anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="ca-shots-arrow" id="caShotsNext" aria-label="Próxima tela">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
           </div>
         </div>
-        <button class="carousel-control next" aria-label="Próximo">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-        </button>
+        <div class="ca-shots-track" id="caShotsTrack">
+          
+          <div class="ca-shot-item">
+            <img src="../assets/images/listapro/screenshot1.png" alt="Tela 1 do aplicativo Lista Pro" loading="lazy">
+          </div>
+
+          <div class="ca-shot-item">
+            <img src="../assets/images/listapro/screenshot2.png" alt="Tela 2 do aplicativo Lista Pro" loading="lazy">
+          </div>
+
+          <div class="ca-shot-item">
+            <img src="../assets/images/listapro/screenshot3.png" alt="Tela 3 do aplicativo Lista Pro" loading="lazy">
+          </div>
+
+          <div class="ca-shot-item">
+            <img src="../assets/images/listapro/screenshot4.png" alt="Tela 4 do aplicativo Lista Pro" loading="lazy">
+          </div>
+
+          <div class="ca-shot-item">
+            <img src="../assets/images/listapro/screenshot5.png" alt="Tela 5 do aplicativo Lista Pro" loading="lazy">
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Recursos em Destaque -->
-    <section class="features-section">
-      <h2 class="section-title">Principais Recursos</h2>
-      <div class="features-grid">
+    <!-- RECURSOS -->
+    <section class="ca-section" id="recursos">
+      <div class="classa-wrap">
+        <div class="ca-section-header">
+          <span class="ca-eyebrow">Recursos principais</span>
+          <h2 class="ca-section-title">O que você faz com o Lista Pro</h2>
+        </div>
+
+        <div class="ca-features-grid">
+          
+          <article class="ca-feature-card">
+            <div class="ca-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg></div>
+            <h3>Listas & Itens Ilimitados</h3>
+            <p>Crie e gerencie quantas listas de compras desejar para diferentes supermercados, feiras ou eventos, sem nenhuma limitação de quantidade.</p>
+          </article>
+
+          <article class="ca-feature-card">
+            <div class="ca-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></div>
+            <h3>Setores & Corredores</h3>
+            <p>Categorize seus produtos por setores (Hortifrúti, Limpeza, Açougue, etc.) para seguir um fluxo inteligente e economizar tempo na loja física.</p>
+          </article>
+
+          <article class="ca-feature-card">
+            <div class="ca-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+            <h3>Estatísticas Detalhadas</h3>
+            <p>Visualize gráficos intuitivos do seu progresso, itens comprados frequentemente e o histórico das suas listas concluídas.</p>
+          </article>
+
+          <article class="ca-feature-card">
+            <div class="ca-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912-1.275-1.275L12 3Z"></path></svg></div>
+            <h3>Livre de Anúncios</h3>
+            <p>Aproveite uma experiência limpa e focada. Como um app Premium, você navega e organiza suas listas sem nenhuma interrupção de publicidade.</p>
+          </article>
+        </div>
+
         
-      <div class="feature-item">
-        <div class="feature-item-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon-svg"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg>
+        <div class="ca-mid-cta">
+          <div class="ca-mid-cta-text">
+            <strong>Quer experimentar o Lista Pro?</strong>
+            <span>Baixe gratuitamente na loja oficial e comece a usar hoje mesmo.</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="ca-mid-cta-btn js-smart-download">
+            Baixar grátis agora
+          </a>
         </div>
-        <h3>Listas & Itens Ilimitados</h3>
-        <p>Crie e gerencie quantas listas de compras desejar para diferentes supermercados, feiras ou eventos, sem nenhuma limitação de quantidade.</p>
-      </div>
-
-      <div class="feature-item">
-        <div class="feature-item-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon-svg"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-        </div>
-        <h3>Setores & Corredores</h3>
-        <p>Categorize seus produtos por setores (Hortifrúti, Limpeza, Açougue, etc.) para seguir um fluxo inteligente e economizar tempo na loja física.</p>
-      </div>
-
-      <div class="feature-item">
-        <div class="feature-item-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon-svg"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
-        </div>
-        <h3>Estatísticas Detalhadas</h3>
-        <p>Visualize gráficos intuitivos do seu progresso, itens comprados frequentemente e o histórico das suas listas concluídas.</p>
-      </div>
-
-      <div class="feature-item">
-        <div class="feature-item-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon-svg"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912-1.275-1.275L12 3Z"></path></svg>
-        </div>
-        <h3>Livre de Anúncios</h3>
-        <p>Aproveite uma experiência limpa e focada. Como um app Premium, você navega e organiza suas listas sem nenhuma interrupção de publicidade.</p>
-      </div>
       </div>
     </section>
 
-    <!-- Avaliações dos Usuários -->
+    <!-- AVALIAÇÕES -->
     
-    <!-- Avaliações dos Usuários -->
-    <section class="reviews-section">
-      <h2 class="section-title">O que dizem os nossos usuários</h2>
-      <div class="reviews-layout">
-        <!-- Coluna da Esquerda: Scorecard de Avaliação -->
-        <div class="reviews-scorecard">
-          <div class="scorecard-big-rating">
-            <span class="big-rating-number">4.9</span>
-            <div class="scorecard-stars">
-              <span class="stars-gold">★★★★★</span>
-            </div>
-            <span class="scorecard-reviews-count">1.430 avaliações</span>
-          </div>
-          <div class="scorecard-bars">
-            <div class="scorecard-bar-row">
-              <span class="bar-label">5</span>
-              <div class="bar-container"><div class="bar-fill" style="width: 88%"></div></div>
-            </div>
-            <div class="scorecard-bar-row">
-              <span class="bar-label">4</span>
-              <div class="bar-container"><div class="bar-fill" style="width: 7%"></div></div>
-            </div>
-            <div class="scorecard-bar-row">
-              <span class="bar-label">3</span>
-              <div class="bar-container"><div class="bar-fill" style="width: 3%"></div></div>
-            </div>
-            <div class="scorecard-bar-row">
-              <span class="bar-label">2</span>
-              <div class="bar-container"><div class="bar-fill" style="width: 1%"></div></div>
-            </div>
-            <div class="scorecard-bar-row">
-              <span class="bar-label">1</span>
-              <div class="bar-container"><div class="bar-fill" style="width: 1%"></div></div>
-            </div>
+    <section class="ca-section ca-section--tinted" id="avaliacoes">
+      <div class="classa-wrap">
+        <div class="ca-section-header">
+          <span class="ca-eyebrow">Quem usa recomenda</span>
+          <h2 class="ca-section-title">Avaliado com 4.9 estrelas</h2>
+        </div>
+
+        <div class="ca-reviews-summary">
+          <div class="ca-score-big">4.9</div>
+          <div class="ca-score-meta">
+            <span class="ca-stars">★★★★★</span>
+            <span>Baseado em 1.430 avaliações</span>
           </div>
         </div>
 
-        <!-- Coluna da Direita: Grid de Depoimentos -->
-        <div class="reviews-grid">
+        <div class="ca-reviews-grid ca-reviews-grid--3">
           
-          <div class="review-card spotlight-card">
-            <div class="review-header">
-              <div class="reviewer-info">
-                <div class="reviewer-avatar">CE</div>
-                <div class="reviewer-meta">
+          <article class="ca-review-card">
+            <p class="ca-review-quote">"Melhor aplicativo de lista de compras! O sistema de setores me ajuda a economizar muito tempo no mercado. Interface muito limpa e rápida."</p>
+            <div class="ca-review-footer">
+              <div class="ca-reviewer">
+                <span class="ca-avatar" aria-hidden="true">CE</span>
+                <div>
                   <strong>Carlos Eduardo</strong>
                   <span>Usuário Premium</span>
                 </div>
               </div>
-              <div class="review-meta-right">
-                <span class="stars">★★★★★</span>
-                <span class="review-verified"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> Verificado</span>
-              </div>
+              <span class="ca-stars" aria-label="5 de 5 estrelas">★★★★★</span>
             </div>
-            <p class="review-comment">"Melhor aplicativo de lista de compras! O sistema de setores me ajuda a economizar muito tempo no mercado. Interface muito limpa e rápida."</p>
-          </div>
+          </article>
 
-          <div class="review-card spotlight-card">
-            <div class="review-header">
-              <div class="reviewer-info">
-                <div class="reviewer-avatar">MC</div>
-                <div class="reviewer-meta">
+          <article class="ca-review-card">
+            <p class="ca-review-quote">"Adoro poder criar listas separadas para o supermercado e para a feira orgânica. O app é extremamente organizado, bonito e fácil de usar."</p>
+            <div class="ca-review-footer">
+              <div class="ca-reviewer">
+                <span class="ca-avatar" aria-hidden="true">MC</span>
+                <div>
                   <strong>Mariana Costa</strong>
                   <span>Usuária Pro</span>
                 </div>
               </div>
-              <div class="review-meta-right">
-                <span class="stars">★★★★★</span>
-                <span class="review-verified"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> Verificado</span>
-              </div>
+              <span class="ca-stars" aria-label="5 de 5 estrelas">★★★★★</span>
             </div>
-            <p class="review-comment">"Adoro poder criar listas separadas para o supermercado e para a feira orgânica. O app é extremamente organizado, bonito e fácil de usar."</p>
-          </div>
+          </article>
 
-          <div class="review-card spotlight-card">
-            <div class="review-header">
-              <div class="reviewer-info">
-                <div class="reviewer-avatar">TO</div>
-                <div class="reviewer-meta">
+          <article class="ca-review-card">
+            <p class="ca-review-quote">"O backup local é ótimo. Os gráficos me dão uma boa ideia de como estão indo minhas despesas no mercado ao longo dos meses."</p>
+            <div class="ca-review-footer">
+              <div class="ca-reviewer">
+                <span class="ca-avatar" aria-hidden="true">TO</span>
+                <div>
                   <strong>Thiago Oliveira</strong>
                   <span>Usuário Ativo</span>
                 </div>
               </div>
-              <div class="review-meta-right">
-                <span class="stars">★★★★★</span>
-                <span class="review-verified"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> Verificado</span>
-              </div>
+              <span class="ca-stars" aria-label="5 de 5 estrelas">★★★★★</span>
             </div>
-            <p class="review-comment">"O backup local é ótimo. Os gráficos me dão uma boa ideia de como estão indo minhas despesas no mercado ao longo dos meses."</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- CTA Final Banner Imersivo -->
-    <section class="support-section">
-
-      <div class="cta-banner">
-        <div class="cta-content">
-          <img src="../assets/images/listapro/icon.png" alt="Ícone de Lista Pro" class="cta-app-icon">
-          <h2>Pronto para otimizar sua rotina?</h2>
-          <p>Baixe agora mesmo o aplicativo Lista Pro na loja oficial e tenha a melhor experiência diretamente do seu smartphone.</p>
-          <div class="download-badges center-badges">
+    <!-- CTA FINAL -->
+    <section class="ca-final-cta">
+      <div class="classa-wrap">
+        <div class="ca-final-box">
+          <img src="../assets/images/listapro/icon.png" alt="Lista Pro">
+          <h2>Comece a usar o Lista Pro</h2>
+          <p>Seu assistente inteligente de compras, sem anúncios e sem limites!</p>
+          <div class="ca-cta-group js-cta-group">
             
-      <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="badge-btn">
-        <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58-33.2-67.8 67.8 67.8 67.8 58-33.2c20.8-11.9 28.7-33.4 28.7-56.1 0-22.8-7.9-44.3-28.7-56.1zM325.3 277.7l60.1 60.1L104.6 499l220.7-221.3z"/></svg>
-        <div class="badge-btn-text">
-          <span class="subtext">Disponível no</span>
-          <span class="maintext">Google Play</span>
-        </div>
-      </a>
-      <div class="badge-btn badge-btn-soon" title="Em breve na App Store">
-        <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-48.7-22.9-84.5-22.4-45.3.6-87.4 25.9-111.1 66.2-48.6 82.2-12.1 201.3 34 263.7 22.4 30.7 49 61.1 82.5 60 32.5-1.2 44.7-20.8 84.4-20.8 39.5 0 50.7 20.8 84.5 20.1 34.1-.7 57.5-27.4 79.8-60.1 25.7-37.1 36.2-73 36.8-75-1.1-.5-70.2-26.2-70.8-106.5zM290.4 86.1c31.3-37.9 25.2-71.8 25.2-71.8s-31.3 2.7-57.9 33.7c-24.9 29-22.8 61.2-22.8 61.2s24.2 4.8 55.5-23.1z"/></svg>
-        <div class="badge-btn-text">
-          <span class="subtext">Em breve na</span>
-          <span class="maintext">App Store</span>
-        </div>
-        <span class="badge-soon-chip">Em breve</span>
-      </div>
+            <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="ca-store-btn ca-store-btn--primary js-android-btn">
+              <svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58-33.2-67.8 67.8 67.8 67.8 58-33.2c20.8-11.9 28.7-33.4 28.7-56.1 0-22.8-7.9-44.3-28.7-56.1zM325.3 277.7l60.1 60.1L104.6 499l220.7-221.3z"/></svg>
+              <span class="ca-store-btn-text">
+                <span class="ca-store-btn-sub">Baixar grátis no</span>
+                <span class="ca-store-btn-main">Google Play</span>
+              </span>
+            </a>
+            <div class="ca-store-btn ca-store-btn--soon" aria-disabled="true">
+              <svg viewBox="0 0 384 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-48.7-22.9-84.5-22.4-45.3.6-87.4 25.9-111.1 66.2-48.6 82.2-12.1 201.3 34 263.7 22.4 30.7 49 61.1 82.5 60 32.5-1.2 44.7-20.8 84.4-20.8 39.5 0 50.7 20.8 84.5 20.1 34.1-.7 57.5-27.4 79.8-60.1 25.7-37.1 36.2-73 36.8-75-1.1-.5-70.2-26.2-70.8-106.5zM290.4 86.1c31.3-37.9 25.2-71.8 25.2-71.8s-31.3 2.7-57.9 33.7c-24.9 29-22.8 61.2-22.8 61.2s24.2 4.8 55.5-23.1z"/></svg>
+              <span class="ca-store-btn-text">
+                <span class="ca-store-btn-sub">Em breve na</span>
+                <span class="ca-store-btn-main">App Store</span>
+              </span>
+            </div>
           </div>
         </div>
       </div>
@@ -322,17 +283,77 @@
 
   </main>
 
-  <!-- Rodapé -->
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ClassA. Todos os direitos reservados para Lista Pro.</p>
-      <div class="footer-links">
-        <a href="../" class="footer-link">Meus Apps</a>
-        <a href="./privacidade.html" class="footer-link">Política de Privacidade</a>
-        <a href="./termos.html" class="footer-link">Termos de Uso</a>
+  <footer class="ca-footer ">
+    <div class="classa-wrap ca-footer-inner">
+      <p>&copy; 2026 ClassA Tecnologia — Lista Pro.</p>
+      <div class="ca-footer-links">
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./termos.html">Termos de Uso</a>
+        <a href="../">Outros Apps</a>
+      </div>
     </div>
   </footer>
-  <!-- Script JS Compartilhado -->
-  <script src="../assets/js/app-page.js"></script>
+
+  
+  <div class="ca-sticky-bar" id="caStickyBar" aria-hidden="true">
+    <div class="ca-sticky-info">
+      <img src="../assets/images/listapro/icon.png" alt="Lista Pro">
+      <div>
+        <div class="ca-sticky-title">Lista Pro</div>
+        <div class="ca-sticky-sub">★ 4.9 • Grátis</div>
+      </div>
+    </div>
+    <a href="https://play.google.com/store/apps/details?id=com.classa.lista_pro" target="_blank" rel="noopener" class="ca-sticky-btn js-smart-download">
+      Baixar grátis
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var iosUrl = '';
+
+      if (isIOS && iosUrl) {
+        document.querySelectorAll('.js-smart-download').forEach(function (el) {
+          el.setAttribute('href', iosUrl);
+        });
+        document.querySelectorAll('.js-cta-group').forEach(function (group) {
+          var androidBtn = group.querySelector('.js-android-btn');
+          var iosBtn = group.querySelector('.js-ios-btn');
+          if (androidBtn && iosBtn) {
+            iosBtn.classList.remove('ca-store-btn--secondary');
+            iosBtn.classList.add('ca-store-btn--primary');
+            androidBtn.classList.remove('ca-store-btn--primary');
+            androidBtn.classList.add('ca-store-btn--secondary');
+            group.insertBefore(iosBtn, androidBtn);
+          }
+        });
+      }
+
+      var track = document.getElementById('caShotsTrack');
+      var prevBtn = document.getElementById('caShotsPrev');
+      var nextBtn = document.getElementById('caShotsNext');
+      if (track && prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', function () {
+          track.scrollBy({ left: -270, behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', function () {
+          track.scrollBy({ left: 270, behavior: 'smooth' });
+        });
+      }
+
+      var hero = document.getElementById('hero');
+      var stickyBar = document.getElementById('caStickyBar');
+      if (hero && stickyBar && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          var visible = !entries[0].isIntersecting;
+          stickyBar.classList.toggle('is-visible', visible);
+          stickyBar.setAttribute('aria-hidden', visible ? 'false' : 'true');
+        }, { threshold: 0.1 });
+        observer.observe(hero);
+      }
+    })();
+  </script>
 </body>
 </html>
