@@ -83,24 +83,32 @@ a {
 .cp-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.95rem;
   letter-spacing: -0.02em;
   color: var(--cp-ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cp-brand span {
+  white-space: nowrap;
 }
 
 .cp-brand img {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   border-radius: 8px;
   border: 1px solid var(--cp-border);
+  flex-shrink: 0;
 }
 
 .cp-header-nav {
   display: flex;
   align-items: center;
   gap: 20px;
+  flex-shrink: 0;
 }
 
 .cp-nav-link {
@@ -109,6 +117,7 @@ a {
   font-weight: 500;
   color: var(--cp-ink-2);
   transition: color 0.15s ease;
+  white-space: nowrap;
 }
 
 .cp-nav-link:hover {
@@ -121,10 +130,12 @@ a {
   gap: 6px;
   background: var(--cp-red);
   color: #ffffff;
-  font-size: 0.875rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  padding: 9px 16px;
+  padding: 8px 13px;
   border-radius: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: background 0.15s ease, transform 0.15s ease;
 }
 
@@ -150,23 +161,24 @@ a {
 
 .cp-trust-bar {
   display: inline-flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
+  gap: 6px;
+  padding: 5px 11px;
   border-radius: 999px;
   background: var(--cp-surface);
   border: 1px solid var(--cp-border);
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--cp-ink-2);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
+  white-space: nowrap;
+  max-width: 100%;
 }
 
 .cp-stars {
   color: var(--cp-yellow);
   letter-spacing: 1px;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   line-height: 1;
 }
 
@@ -417,6 +429,49 @@ a {
 /* ==========================================================================
    SCREENSHOTS STRIP
    ========================================================================== */
+.cp-shots-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.cp-shots-head .cp-section-header {
+  margin-bottom: 0;
+}
+
+.cp-shots-nav {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cp-shots-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--cp-border-strong);
+  background: #ffffff;
+  color: var(--cp-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cp-shots-arrow:hover {
+  background: var(--cp-surface);
+  border-color: var(--cp-ink);
+}
+
+.cp-shots-arrow svg {
+  width: 18px;
+  height: 18px;
+}
+
 .cp-shots-wrap {
   position: relative;
 }
@@ -426,6 +481,7 @@ a {
   gap: 16px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;
   padding: 4px 2px 16px;
   scrollbar-width: thin;
@@ -439,12 +495,25 @@ a {
   border: 1px solid var(--cp-border);
   background: #ffffff;
   box-shadow: 0 6px 18px rgba(17, 24, 39, 0.07);
+  display: flex;
+  flex-direction: column;
 }
 
 .cp-shot-item img {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.cp-shot-caption {
+  padding: 11px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cp-ink);
+  text-align: center;
+  background: #ffffff;
+  border-top: 1px solid var(--cp-border);
+  line-height: 1.35;
 }
 
 /* ==========================================================================
@@ -492,6 +561,51 @@ a {
   font-size: 0.92rem;
   color: var(--cp-ink-2);
   line-height: 1.55;
+}
+
+/* Mid-page CTA Strip */
+.cp-mid-cta {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border-radius: var(--cp-radius);
+  background: var(--cp-surface-warm);
+  border: 1px solid #fecaca;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.cp-mid-cta-text strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--cp-ink);
+  margin-bottom: 2px;
+}
+
+.cp-mid-cta-text span {
+  font-size: 0.88rem;
+  color: var(--cp-ink-2);
+}
+
+.cp-mid-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cp-red);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 11px 20px;
+  border-radius: 9px;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.cp-mid-cta-btn:hover {
+  background: var(--cp-red-hover);
 }
 
 /* ==========================================================================
@@ -799,6 +913,26 @@ a {
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (min-width: 640px) {
+  .cp-brand {
+    font-size: 1rem;
+  }
+
+  .cp-header-cta {
+    font-size: 0.875rem;
+    padding: 9px 16px;
+  }
+
+  .cp-trust-bar {
+    font-size: 0.82rem;
+    padding: 6px 12px;
+    gap: 8px;
+  }
+
+  .cp-mid-cta {
+    flex-direction: row;
+    align-items: center;
+  }
+
   .cp-cta-group {
     flex-direction: row;
     flex-wrap: wrap;
@@ -854,6 +988,10 @@ a {
 
   .cp-shot-item {
     flex: 0 0 245px;
+  }
+
+  .cp-shots-nav {
+    display: inline-flex;
   }
 
   .cp-footer {

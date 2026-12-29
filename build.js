@@ -323,10 +323,19 @@ function build() {
       ? fs.readFileSync(customTemplatePath, 'utf-8')
       : landingTemplate;
 
+    const cpScreenshotCaptions = [
+      'Galeria com +80 encartes temáticos',
+      'Monte encartes completos no celular',
+      'Exporte em PDF pronto para imprimir',
+      'Cartazes de gôndola e hortifrúti',
+      'Divulgue no WhatsApp e Instagram'
+    ];
+
     const cpScreenshotsHtml = (app.screenshots || []).map((url, idx) => `
-            <div class="cp-shot-item">
-              <img src="${url}" alt="Tela ${idx + 1} do aplicativo ${app.name}" loading="lazy">
-            </div>`).join('\n');
+            <figure class="cp-shot-item">
+              <img src="${url}" alt="${cpScreenshotCaptions[idx] || `Tela ${idx + 1} do aplicativo ${app.name}`}" loading="lazy">
+              <figcaption class="cp-shot-caption">${cpScreenshotCaptions[idx] || `Tela ${idx + 1}`}</figcaption>
+            </figure>`).join('\n');
 
     const cpReviewsHtml = (app.reviews || []).map(rev => {
       const initials = rev.name.trim().split(/\s+/).map(n => n[0]).join('').substring(0, 2).toUpperCase();

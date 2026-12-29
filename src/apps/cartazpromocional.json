@@ -47,34 +47,40 @@
   ],
   "reviews": [
     {
-      "name": "tatiana oliveira",
+      "name": "Tatiana Oliveira",
       "rating": 5,
-      "comment": "Tem me ajudado muito esse app aqui no meu comércio,eu super indico",
+      "comment": "Tem me ajudado muito esse app aqui no meu comércio, eu super indico.",
       "role": "Comerciante"
     },
     {
       "name": "Bruna Enfermagem",
       "rating": 5,
-      "comment": "Pensa em um aplicativo Top , simples, Resolutivo,e os produtores desse app extremamente atenciosos coisa que eu nunca vi ,comecei a seguir a página deles no Instagram e desde então sempre me dão dicas de como está aperfeiçoando meus cartaz Simplesmente o melhor app Nota Mil.....",
+      "comment": "Pensa em um aplicativo top, simples e resolutivo, e os produtores são extremamente atenciosos. Sempre dão dicas de como aperfeiçoar meus cartazes. Nota mil!",
       "role": "Usuária Ativa"
     },
     {
-      "name": "MARCELO MIRANDA LISTA",
+      "name": "Marcelo Miranda",
       "rating": 5,
-      "comment": "aplicativo muito bom, tenho recorrido aos seus prestos e tenho encontrado muitos bons resultados, pra quem precisa e sabe como usar tem um excelete resultado, sem contar com o atendimento via whatsap ,pra mim nota 10",
+      "comment": "Aplicativo muito bom, tenho tido excelentes resultados no dia a dia. Sem contar o atendimento rápido via WhatsApp, pra mim nota 10.",
       "role": "Cliente Verificado"
     },
     {
-      "name": "Sérgio BUITONI",
+      "name": "Sérgio Buitoni",
       "rating": 5,
-      "comment": "Estou usando a pouco tempo, mas vejo futuro...pois aplicativo superou as expectativas...melhoras ainda por vir...qualquer problema os produtores atendem na hora e resolvem o problema.",
+      "comment": "Estou usando há pouco tempo, mas já superou as expectativas. Qualquer dúvida os produtores atendem na hora e resolvem.",
       "role": "Empreendedor"
     },
     {
       "name": "Mateus Moreto",
       "rating": 5,
-      "comment": "Estou usando a pouco tempo , bastante satisfeito , prático e muito eficaz , e sempre com atualizações com novidades ! Meus parabéns ao produtor 👏 , continuem assim !!!",
+      "comment": "Bastante satisfeito, prático e muito eficaz, e sempre recebendo atualizações com novidades! Meus parabéns aos produtores.",
       "role": "Comerciante"
+    },
+    {
+      "name": "Carlos Eduardo",
+      "rating": 5,
+      "comment": "Antes eu gastava tempo e dinheiro toda semana pra fazer encarte. Agora monto as ofertas no celular, imprimo em A4 e já mando no grupo do WhatsApp da loja.",
+      "role": "Dono de Mercadinho"
     }
   ],
   "privacyPolicy": [

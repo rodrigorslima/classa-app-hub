@@ -45,11 +45,11 @@
       <div class="cartaz-wrap cp-hero-grid">
         <div>
           <div class="cp-trust-bar">
-            <span class="cp-stars" aria-label="Nota {{APP_RATING}} de 5">★★★★★</span>
+            <span class="cp-stars" aria-label="Nota {{APP_RATING}} de 5">★</span>
             <span>{{APP_RATING}}</span>
-            <span class="cp-dot">•</span>
+            <span class="cp-dot">·</span>
             <span>{{APP_REVIEWS_COUNT}} avaliações</span>
-            <span class="cp-dot">•</span>
+            <span class="cp-dot">·</span>
             <span>+50 mil downloads</span>
           </div>
 
@@ -147,14 +147,24 @@
     <!-- TELAS REAIS DO APP -->
     <section class="cp-section cp-section--tinted" id="telas">
       <div class="cartaz-wrap">
-        <div class="cp-section-header">
-          <span class="cp-eyebrow">Por dentro do app</span>
-          <h2 class="cp-section-title">Veja como é fácil montar suas ofertas</h2>
-          <p class="cp-section-lead">Arraste para o lado para conferir telas reais do aplicativo.</p>
+        <div class="cp-shots-head">
+          <div class="cp-section-header">
+            <span class="cp-eyebrow">Por dentro do app</span>
+            <h2 class="cp-section-title">Veja como é fácil montar suas ofertas</h2>
+            <p class="cp-section-lead">Arraste para o lado para conferir telas reais do aplicativo.</p>
+          </div>
+          <div class="cp-shots-nav" aria-label="Navegar pelas telas">
+            <button type="button" class="cp-shots-arrow" id="cpShotsPrev" aria-label="Tela anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="cp-shots-arrow" id="cpShotsNext" aria-label="Próxima tela">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
         </div>
 
         <div class="cp-shots-wrap">
-          <div class="cp-shots-track">
+          <div class="cp-shots-track" id="cpShotsTrack">
             {{CP_SCREENSHOTS}}
           </div>
         </div>
@@ -201,6 +211,16 @@
             <h3>Sua marca em cada oferta</h3>
             <p>Adicione o logotipo da sua loja, endereço, telefone e cores do seu negócio, e compartilhe em PNG direto no WhatsApp e Instagram.</p>
           </article>
+        </div>
+
+        <div class="cp-mid-cta">
+          <div class="cp-mid-cta-text">
+            <strong>Quer testar no seu celular agora?</strong>
+            <span>Baixe gratuitamente e monte seu primeiro cartaz em menos de 1 minuto.</span>
+          </div>
+          <a href="{{PLAY_STORE_URL}}" target="_blank" rel="noopener" class="cp-mid-cta-btn js-smart-download">
+            Baixar grátis agora
+          </a>
         </div>
       </div>
     </section>
@@ -254,6 +274,16 @@
           <details class="cp-faq-item">
             <summary>Preciso saber mexer em programas de design?</summary>
             <p>Não. Os modelos já vêm prontos com destaque de preço no padrão de supermercado — você só escolhe o modelo, digita o produto e o valor, e o cartaz fica pronto.</p>
+          </details>
+
+          <details class="cp-faq-item">
+            <summary>Posso colocar a logo e os dados da minha loja?</summary>
+            <p>Sim! Você pode inserir o logotipo do seu comércio, endereço, telefone/WhatsApp e personalizar as cores para manter a identidade da sua loja em todos os cartazes e encartes.</p>
+          </details>
+
+          <details class="cp-faq-item">
+            <summary>Funciona tanto no Android quanto no iPhone?</summary>
+            <p>Sim. O Cartaz Promocional está disponível oficialmente na Google Play Store (para celulares e tablets Android) e na App Store (para iPhone e iPad).</p>
           </details>
         </div>
       </div>
@@ -338,6 +368,19 @@
             androidBtn.classList.add('cp-store-btn--secondary');
             group.insertBefore(iosBtn, androidBtn);
           }
+        });
+      }
+
+      // Navegação do carrossel de telas no desktop
+      var track = document.getElementById('cpShotsTrack');
+      var prevBtn = document.getElementById('cpShotsPrev');
+      var nextBtn = document.getElementById('cpShotsNext');
+      if (track && prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', function () {
+          track.scrollBy({ left: -280, behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', function () {
+          track.scrollBy({ left: 280, behavior: 'smooth' });
         });
       }
 
